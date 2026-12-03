@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 19:11 UTC",
+ "generated_at": "2026-12-03 00:24 UTC",
  "source": "https://github.com/ZiChuanLan/freebie-radar",
  "items": [
   {
@@ -25,28 +25,6 @@
    "expires_at": null
   },
   {
-   "title": "周末赛博鸡蛋，智谱ZCODE领取3亿TOKEN，GLM-5.3-FLASH",
-   "summary": "周末赛博鸡蛋，智谱ZCODE领取3亿TOKEN，GLM-5.3-FLASH",
-   "url": "https://t.me/s/nodeseekc/1037655",
-   "category": "ai",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 88,
-   "published_at": "2026-11-27T11:52:31.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "muse助力 邀请码",
-   "summary": "快来看看你的个人 AI 智能体 Muse 。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。 邀请码：1S1N10 https://muse.ai/join",
-   "url": "https://www.nodeloc.com/t/120087",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 86,
-   "published_at": "2026-11-30T09:31:26.000Z",
-   "expires_at": null
-  },
-  {
    "title": "自建 Deepseek-v4.1-flash 无限量",
    "summary": "没有并发限制，站起来蹬，给大家发发福利，薅秃算我输 Base URL : http://117.50.34.24:9973/v1 API Key : [redacted] Model : deepseek-v4.1-flash 25 个帖子 - 25 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3263997",
@@ -55,6 +33,17 @@
    "source": "linuxdo-welfare",
    "score": 85,
    "published_at": "2026-11-28T11:31:23.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "100张 image 2.6生图模型（day3）",
+   "summary": "url： https://api.xiaonbai.top api:[redacted] (base64解码各位佬） 1 个帖子 - 1 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3284939",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 84,
+   "published_at": "2026-12-02T02:27:43.000Z",
    "expires_at": null
   },
   {
@@ -69,17 +58,6 @@
    "expires_at": "2026-12-31T15:59:59.000Z"
   },
   {
-   "title": "MiniMax M3.1 Flash限时免费",
-   "summary": "频道 千问办公 MiniMax M3.1 Flash 限时免费 🎁，12 月 2 日 23:59 前用这个模型对话、创作、办公都不耗积分。 只免文本推理，联网搜索、多模态这些附加能力照常扣积分。 2026年11月26日11:00起至2026年12月2日23:59止，共7天（北京时间） 公告地址：https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free",
-   "url": "https://www.nodeloc.com/t/120062",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 84,
-   "published_at": "2026-11-30T06:53:27.000Z",
-   "expires_at": "2026-12-02T15:59:59.000Z"
-  },
-  {
    "title": "分享一个mistral api 还有 90刀额度 1天重置",
    "summary": "https://api.mistral.ai/v1 [redacted] 2 个帖子 - 2 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3268912",
@@ -91,14 +69,14 @@
    "expires_at": null
   },
   {
-   "title": "OpenRouter 新免费模型：ScaleDown: Toolcall (free)",
-   "summary": "977K 上下文 · Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
-   "url": "https://openrouter.ai/scaledown/toolcall:free",
+   "title": "OpenRouter 新免费模型：Recursive: Flint 1.1 (free)",
+   "summary": "256K 上下文 · Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+   "url": "https://openrouter.ai/recursive/flint-v1.1:free",
    "category": "ai",
    "obtain": "free",
    "source": "openrouter-free",
    "score": 83,
-   "published_at": "2026-12-01T14:04:25.000Z",
+   "published_at": "2026-12-02T21:54:25.000Z",
    "expires_at": null
   },
   {
@@ -135,6 +113,17 @@
    "expires_at": null
   },
   {
+   "title": "muse助力 邀请码",
+   "summary": "快来看看你的个人 AI 智能体 Muse 。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。 邀请码：1S1N10 https://muse.ai/join",
+   "url": "https://www.nodeloc.com/t/120087",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 82,
+   "published_at": "2026-11-30T09:31:26.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Workbuddy国际版deepseek4.1f 12.1-12.14期间免费",
    "summary": "Workbuddy国际版deepseek4.1f 12.1-12.14期间免费",
    "url": "https://t.me/s/nodeseekc/1047325",
@@ -168,17 +157,6 @@
    "expires_at": null
   },
   {
-   "title": "image2. 5- flash api生图 不限张数",
-   "summary": "ai01.teleapi.top 虾蹬生图 · 公益画站 一句话，画成图。免费 AI 生图，不限张数，写下提示词就能出图。 前三天说每人每天5000张 api生图 700人领取了key 结果就只有一百多人用了 三天所有人总共才跑了六千多张 既然这样那就放开吧 另外做了以下方面升级 每人api不限张数 不限时间(渠道拉闸为止) 3.尺寸升级，共11种: 1比1、9比16、16比9、2K、2048比2048、2048比1080、1920比1080、4K、4096比4096、3840比2160、2160比3840。最大就是4k api支持图生图，参考图也可以上传多张！ -d ‘{“prompt”:…",
-   "url": "https://linux.do/t/topic/3257671",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 81,
-   "published_at": "2026-11-27T09:28:31.000Z",
-   "expires_at": null
-  },
-  {
    "title": "周末福利：生图 API 额度充足，继续免费送 $500 GPT 生图 Key！",
    "summary": "base url：https://api.lowseek.ai/v1 api key：[redacted]",
    "url": "https://www.nodeloc.com/t/119873",
@@ -190,36 +168,14 @@
    "expires_at": null
   },
   {
-   "title": "雪花公益 渠道公告",
-   "summary": "本站上新模型 tr/deepseek-v4.1-flash 稳定可用 首字较慢 10s左右 可前往 https://hub.linux.do 渠道id #26882 进行不限量体验 同时 站点内积分更换为按m/token 计费 未来会上新模型 请大家敬请期待 35 个帖子 - 13 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3259572",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 80,
-   "published_at": "2026-11-27T14:22:04.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "（已完）腾讯token plan，最后一天了，大家使劲蹬",
-   "summary": "OPENAI_API_KEY=[redacted] OPENAI_BASE_URL= https://api.lkeap.cloud.tencent.com/plan/v3 6 个帖子 - 4 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3258434",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 80,
-   "published_at": "2026-11-27T11:00:35.000Z",
-   "expires_at": null
-  },
-  {
    "title": "Cloudflare Tunnel — You can expose locally running HTTP port over a tunnel to a random subdomain on",
    "summary": "You can expose locally running HTTP port over a tunnel to a random subdomain on trycloudflare.com use Quick Tunnels, No account required. More features (TCP tunnel, Load balancing, VPN) in Zero Trust Free Plan.",
    "url": "https://www.cloudflare.com/products/tunnel",
    "category": "cloud",
    "obtain": "free",
    "source": "github-free-for-dev",
-   "score": 80,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 79,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -231,17 +187,6 @@
    "source": "linuxdo-welfare",
    "score": 79,
    "published_at": "2026-12-01T06:21:25.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Help me test: free Inkling 2 Endpoint for 24h",
-   "summary": "Hey LES, Preparing to host a free LLM API at a larger scale soon for the lowend community. I'm working on a load balancer and am hoping to stress test it a bit and see how much real-world traffic can be handled per GPU. So will be running a free LLM API for the next 24 hours . The model is Inkling…",
-   "url": "https://lowendspirit.com/discussion/11722/help-me-test-free-inkling-2-endpoint-for-24h",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-lowendspirit",
-   "score": 79,
-   "published_at": "2026-11-29T21:52:42.000Z",
    "expires_at": null
   },
   {
@@ -278,6 +223,17 @@
    "expires_at": null
   },
   {
+   "title": "Help me test: free Inkling 2 Endpoint for 24h",
+   "summary": "Hey LES, Preparing to host a free LLM API at a larger scale soon for the lowend community. I'm working on a load balancer and am hoping to stress test it a bit and see how much real-world traffic can be handled per GPU. So will be running a free LLM API for the next 24 hours . The model is Inkling…",
+   "url": "https://lowendspirit.com/discussion/11722/help-me-test-free-inkling-2-endpoint-for-24h",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-lowendspirit",
+   "score": 78,
+   "published_at": "2026-11-29T21:52:42.000Z",
+   "expires_at": null
+  },
+  {
    "title": "muse注册教程（主要是些经验分享）",
    "summary": "以下流程，来自x博主。 电脑操作完之后很大概率会出现这个画面 先别急，你可以选ID photos，然后选驾照。上传中国的身份证，过几分钟就可以通过了。（这应该是bug） 按照我帮几位佬注册的经验来看，可以参考如下! 注意点一：尽量使用干净的梯子，挂载代理网址。（ Free Web Proxy — Browse from Another Country | IP Info ）有家宽最好。 注意点二：最好使用Google邮箱。 注意点三：最好不要频频使用同一个账号去注册，该邮箱账号最好还注册过meta旗下软件如facebook ，ins等等。 （PS：各位佬注册成功的话 可以填一下我的邀请码 M…",
    "url": "https://linux.do/t/topic/3260141",
@@ -311,25 +267,14 @@
    "expires_at": null
   },
   {
-   "title": "雪花公益 300刀 key免费使用",
-   "summary": "地址 https://api-call.209422.xyz key [redacted] 好用可以蹲一下注册码 模型可用ds系列 21 个帖子 - 9 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3283616",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 75,
-   "published_at": "2026-12-01T17:06:54.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "50份GPT,0.1X,每份5刀=50刀,总计2500刀，5积分可领",
-   "summary": "cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 大家友善使用，不要破甲蒸馏，谢谢 只能在codex中使用，不要使用别的agent大量请求，不然会被风控 22 个帖子 - 14 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3281871",
+   "title": "【领完了】早起鸟儿有虫吃Day8,50份GPT,0.1X,每份5刀=50刀,总计2500刀，5积分可领",
+   "summary": "cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 领过的佬不要领了哦，用不了，把额度留个新的佬 限制了只能在codex中使用 请大家友善使用，不要破甲蒸馏，自己的号池 36 个帖子 - 23 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3284264",
    "category": "ai",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
    "score": 75,
-   "published_at": "2026-12-01T11:22:12.000Z",
+   "published_at": "2026-12-02T00:51:48.000Z",
    "expires_at": null
   },
   {
@@ -399,25 +344,36 @@
    "expires_at": null
   },
   {
-   "title": "OpenAI发钱了？每月最高500美元API额度等你领",
-   "summary": "编辑｜张倩 给 OpenAI 充值这么久，终于可以见到回头钱了？ 刚刚，OpenAI 上线了一项新的福利 —— 符合条件的 ChatGPT Pro 和 Business 订阅用户，现在可以领取每月最高 500 美元的免费 API 额度 ，而且这不是一次性的新用户优惠，只要订阅和福利政策持续有效，每个计费周期都可以自动获得。 那么，具体怎么领，谁能领，我们一起来看。 每月最多送 500 美元， 具体怎么领？ 先说最重要的：这次福利覆盖的是 ChatGPT Pro 和符合条件的 Business 用户，而且订阅必须已经生效至少 7 天。月活最高的 Plus 用户、Go、免费版、试用期、Enter…",
-   "url": "https://zhuanlan.zhihu.com/p/2099154301486642609",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 75,
-   "published_at": "2026-11-27T05:35:56.560Z",
-   "expires_at": null
-  },
-  {
-   "title": "infercom.ai 注册送5刀 minimax-m3.1",
-   "summary": "是sambanova的欧洲版 支持企业教育gmail快捷登录 sambanova前段时间上架了GLM-5.3 未来Infercom也可能上 3 个帖子 - 3 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3254494",
+   "title": "超顶级tts模型免费用",
+   "summary": "就在今天凌晨 fish audio发布了最新一代tts模型s3pro，杀进了AA榜TTS前三 并宣布免费使用一个月 去官网创建API选择s3-pro-free即可使用，据官方所说与付费版性能一致 Fish Audio Fish Audio 文字转语音与语音克隆，情感控制无与伦比。 找不到API页面的可以点击左上角切换成开发者 这fish stuido真是大善人吧，s2.1pro都免费几个月了，s3pro又免费了 12 个帖子 - 11 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3290280",
    "category": "ai",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
-   "score": 75,
-   "published_at": "2026-11-27T03:02:30.000Z",
+   "score": 74,
+   "published_at": "2026-12-02T23:23:24.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "［AF F］阿里版muse，免费4核/8g/30g盘，抓紧注册",
+   "summary": "阿里家也出muse、小豆这种了，也自带云电脑 • 配置：4 核 CPU、8 GB 内存、30 GB 系统盘，预装 Ubuntu 22.04 开发环境，开箱即用 • 功能：云端运行，不占本地资源，打开就能干活；文件和环境都在云端，换设备接着用 体验入口 Qoder智能体编程平台 提醒：这是我实际运行环境的实测规格，正式推之前跟官方活动页对下参数口径。 3 个帖子 - 2 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3290194",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 74,
+   "published_at": "2026-12-02T20:35:19.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "反重力官网写着个人免费档不用绑卡，Tab 补全和行内改代码无限次，只是 Agent 按周给额度...",
+   "summary": "自取哈https://antigravity.google/pricing",
+   "url": "https://www.nodeseek.com/post-1101519-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2026-12-02T15:08:55.000Z",
    "expires_at": null
   },
   {
@@ -429,17 +385,6 @@
    "source": "rss-nodeseek",
    "score": 74,
    "published_at": "2026-12-01T03:02:09.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "白嫖 $30 云电脑 Prized，不用绑卡",
-   "summary": "Prized 是给 AI Agent 用的云电脑。 它有什么： 终端、文件、桌面、全都有，网页上就能看画面、操作 5 个地区：美国俄勒冈、加州、弗吉尼亚、俄亥俄、欧洲法兰克福 盒子（Box）是长期用的电脑，文件、软件、登录都留着；沙箱（Sandbox）是一次性的临时机器，跑完就删，适合跑代码、做实验 不用的时候点 Pause 暂停，只收一点点磁盘钱，唤醒也很快 能干啥： 让 Agent 在上面跑项目、跑测试、修 bug 起个网站、API…",
-   "url": "https://www.nodeloc.com/t/120179",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 74,
-   "published_at": "2026-12-01T02:30:26.000Z",
    "expires_at": null
   },
   {
@@ -462,6 +407,28 @@
    "source": "linuxdo-welfare",
    "score": 74,
    "published_at": "2026-11-30T05:49:02.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "大肥鱼公益站key",
+   "summary": "蹬GPT apikey.casa 福利站 - AI API Gateway [redacted] 6 个帖子 - 6 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3271000",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 74,
+   "published_at": "2026-11-30T01:39:16.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【门槛有点高，用处不大】【coursera】免费领 3 个月 Gemini Pro",
+   "summary": "Coursera Google AI 由 Google 提供。Build your AI fluency and get more done, faster. Get the AI skills employers are looking for and create 20+ solutions you can use at work, ... 免费注册。 操作步骤： 打开链接，登录 / 注册 Coursera 账号 报名 Google AI Professional Certificate（课程本身免费旁听） 按邮件 / 页面提示激活 3 个月 Gemini Pro 用满后不用，务必在 3…",
+   "url": "https://linux.do/t/topic/3269182",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 74,
+   "published_at": "2026-11-29T12:41:39.000Z",
    "expires_at": null
   },
   {
@@ -531,80 +498,47 @@
    "expires_at": null
   },
   {
-   "title": "免费GPT-6.1-sol",
-   "summary": "cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 码和URL放到了cdk 欢迎大家领取哦 免费的GPT-6.1-sol 3 个帖子 - 2 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3259508",
+   "title": "gpt pro 500 随便蹬吧",
+   "summary": "http://43.133.70.186:8080/v1 [redacted] 2 个帖子 - 2 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3288851",
    "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 74,
-   "published_at": "2026-11-27T14:11:00.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "26-11-27 周末赛博鸡蛋，智谱ZCODE领取3亿TOKEN，GLM-5.3-FLASH模型",
-   "summary": "https://zcode.z.ai/cn 下载客户端，登录，左下角会弹活动，点击领取，3亿token，GLM-5.3-FLASH模型 周五晚上11点生效，下周一早上9点过期",
-   "url": "https://keylol.com/t1056543-1-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-keylol",
-   "score": 74,
-   "published_at": "2026-11-27T11:53:37.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Kimi for Science 科研支持计划开放申请：最高 15 万元 API Credits，约 70 亿 Tokens",
-   "summary": "分享一个面向科研人员的AI资源支持计划，有做科研、AIAgent、数据分析或者科学计算的朋友可以关注一下。MoonshotAI（Kimi）推出了KimiforScience计划，希望通过AI模型调用额度和技术支持，帮助科研人员探索更有挑战性的科学问题。🚀项目提供什么支持？入选研究者可以获得：最高15万元KimiA",
-   "url": "https://www.nodeseek.com/post-1085918-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeseek",
-   "score": 74,
-   "published_at": "2026-11-27T10:50:18.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【哔哩公益站】快来下哔哩的棋，薅5亿DeepSeek",
-   "summary": "公益发帖模板 （点击了解更多详细信息） 公益站主贴： 【哔哩公益站】(试运行) deepseek-4.1-flash狂欢 福利羊毛 公益发帖模板 半年前刚入站时就是吃的早期大佬的公益token长大，如今有了资源想取之社区回馈社区. 模型对接deepseek官方，永远是最新模型，可以测指纹验真假 目前模型有 deepseek-v4.1-flash (官方峰谷计费，可LDC 1:1兑换额度（现改为按token计费，按等级兑换额度）) 后续视情况决定是否上其他模型 目前我的官key额度充足，所以会每天发放apike… 头一次下这种象棋棋，快被人机虐哭了 12 个帖子 - 11 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3255566",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 74,
-   "published_at": "2026-11-27T05:00:57.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Sandscale免费层：每月100 vCPU·小时微VM沙箱，3台并行+5GB存储",
-   "summary": "优惠内容 Sandscale 提供 Firecracker microVM 沙箱、workspace 与 build host，面向 Claude Code、Codex 等编码代理，提供 SDK 与 MCP 接入，每个 box 只在唤醒时计费，暂停与空闲免费。免费层 $0：每月 100 唤醒 vCPU·小时、同时最多 3 台、5GB 存储、1 个 workspace、单机最大 2 vCPU、单次会话最长 4 小时、无 burst；Pro…",
-   "url": "https://www.nodeloc.com/t/119652",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 74,
-   "published_at": "2026-11-27T04:35:23.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "送几个 ds key ， 每个 key 1 亿 token",
-   "summary": "baseURL : https://gate.fency.me/v1 查看key额度： Done Hub cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 下面链接 25LDC ，有效期 24 + 12 个小时，ds ，glm 模型 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 LDC 小店看小鸡并发量补货，有货就能拍，拍到都能用 LD士多 商品详情 - LD士多 在 LD士多 查看商品详情、价格与兑换方式。 9 个帖子 - 9 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3254517",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 74,
-   "published_at": "2026-11-27T03:05:03.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "动态IP1G福利，速刷 全球范围",
-   "summary": "proxy.relaysproxy.com:81:user_079e1379b8-session-6nbndwjm-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-session-8xx3entu-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-session-ddr77p6m-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-sessio…",
-   "url": "https://linux.do/t/topic/3282661",
-   "category": "cloud",
    "obtain": "free",
    "source": "linuxdo-welfare",
    "score": 73,
-   "published_at": "2026-12-01T13:45:36.000Z",
+   "published_at": "2026-12-02T12:40:00.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "免費影片圖片生成,MiniMax H3 Video 等等",
+   "summary": "免費影片圖片生成,MiniMax H3 Video 等等 MiniMax 現在的影片和圖片生成功能免費使用 Flovia 與 MiniMax 合作，從今天起內容創作費用為 $0 • 電影級影片 • 4K 圖片 • 旁白和語音克隆 免費額度，每 5 小時、每週和每月都會重置 但要用 MCP server ,加API KEY 支持的模型: 文字：OpenAI gpt-6-luna（預設）、gpt-6.1-terra、gpt-6.2-sol、…",
+   "url": "https://www.nodeloc.com/t/120403",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 73,
+   "published_at": "2026-12-02T09:05:45.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "反代了部分trea的额度，支持Kimi、Glm、DeepSeek等",
+   "summary": "目前额度充足，后面人多了可能429，不抗高并发。 https://trea.imkai.xyz/v1 [redacted] 1 个帖子 - 1 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3285565",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2026-12-02T03:52:44.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1017",
+   "summary": "OpenRouter key: [redacted] deepseek/deepseek-v4.1-flash-1017 https://hub.linux.do/v1 ah-[redacted] deepseek/deepseek-v4.1-flash-1017 11 个帖子 - 5 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3284474",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2026-12-02T01:29:00.000Z",
    "expires_at": null
   },
   {
@@ -616,6 +550,17 @@
    "source": "linuxdo-welfare",
    "score": 73,
    "published_at": "2026-12-01T09:30:05.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "用EDU 帐号登入 gemini 可免费使用neno hydrogen 模型",
+   "summary": "用EDU 帐号登入 gemini 可免费使用neno hydrogen 模型",
+   "url": "https://t.me/s/nodeseekc/1047840",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "tg-cn-deals",
+   "score": 73,
+   "published_at": "2026-12-01T06:11:40.000Z",
    "expires_at": null
   },
   {
@@ -641,6 +586,17 @@
    "expires_at": null
   },
   {
+   "title": "MRouter 每天 500 次调用，白嫖到 2027 年，支持 DeepSeek-V4-1-Flash",
+   "summary": "MRouter 每天 500 次调用，白嫖到 2027 年，支持 DeepSeek-V4-1-Flash 手机号注册之后就送一个Token Lite 订阅套餐，每天有 500 次调用额度，模型可以使用deepseek-v4-1-flash。 到期时间为2027 年 2 月 28 日。 官网 www.mrouter.cn MRouter-新一代词元｜Token智能路由 MRouter是靠谱云旗下的新一代词元Token智能路由网关平台， 提…",
+   "url": "https://www.nodeloc.com/t/119924",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 73,
+   "published_at": "2026-11-29T07:28:17.000Z",
+   "expires_at": "2027-02-28T15:59:59.000Z"
+  },
+  {
    "title": "Found an AI API provider with ~$11 free starter credits (includes Claude)",
    "summary": "Found an AI API provider currently giving out ~$11 in starter credits for new accounts ($1 on signup + $10 after completing basic account verification via Telegram). Includes access to Claude models via a standard OpenAI…",
    "url": "https://www.nodeloc.com/t/119844",
@@ -649,50 +605,6 @@
    "source": "rss-nodeloc",
    "score": 73,
    "published_at": "2026-11-28T13:15:12.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "xiaomi tokenplan - 等价额度23￥ -11/28 23:59(UTC)到期",
-   "summary": "xiaomi tokenplan，等价额度 23 RMB，快到期了，用得上的 xdm 自取： ​apikey： tp-[redacted] ​ OpenAI 接口协议：​ https://token-plan-cn.xiaomimimo.com/v1 1 个帖子 - 1 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3257873",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-11-27T09:46:26.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "送一点官转ds",
-   "summary": "[redacted] 好用的话过来点个赞 3 个帖子 - 2 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3256823",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-11-27T07:51:46.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "AWS quick白嫖 似乎是opus5.5",
-   "summary": "AWS Quick（简称awsquick） 是亚马逊AWS推出的AI办公工作台，定位“海外版WorkBuddy”，集成智能体、搜索、自动化等功能，免费版可调用Claude Opus 5.5等模型，按AI输出时间计费，适合个人及团队提升效率。 个人免费版：每月10小时AI输出时间（非Token），1号重置，空闲不计费；新用户享30天Pro试用，亚马逊卖家可领一年Quick Plus（含10个子账号）。 访问 Amazon Quick：个人与企业 AI Agent 智能体人工智能助手 - AWS 注册（无需AWS账号/信用卡）好像现在有登录注册需要填手机号码验证了 有点门槛但是感觉不高 600积…",
-   "url": "https://linux.do/t/topic/3252965",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-11-26T19:09:38.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "免費 AI · 35B 無審查 API – 無需帳戶",
-   "summary": "免費 AI · 35B 無審查 API – 無需帳戶 有一個 35B 無審查 API 模型可以立即免費使用，無需帳戶且無需付款。回應時間低於 1 秒。 每天可享 10,000 次請求，於 UTC 00:00 重置（越南時間上午 7:00）。可與任何支援 OpenAI 相容選項的應用程式一起使用。 🎯 使用方法： 開啟頁面並立即在測試框中試用。 在應用程式中，將 base URL 設定為 https://api.apisfreellm.c…",
-   "url": "https://www.nodeloc.com/t/119309",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 73,
-   "published_at": "2026-11-25T02:53:52.000Z",
    "expires_at": null
   },
   {
@@ -707,14 +619,47 @@
    "expires_at": null
   },
   {
-   "title": "免费使用Minimax生图和视频",
-   "summary": "x上看到的，https://flovia.dev/",
-   "url": "https://www.nodeloc.com/t/120283",
+   "title": "[ ArcaneAI ] 公益站上新生图模型",
+   "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容 （点击了解更多详细信息） 上线 gpt-image-2.6 和 gpt-image-2.5 系列模型，具体模型看模型广场 这里给几个邀请码 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 21 个帖子 - 12 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3288759",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-02T12:19:01.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "美区 ISP 免费体验福利！这次直接放4条7天不限量美国原生纯净静态 IP，免费体验，不玩套路！",
+   "summary": "🔥黑五福利来了！做跨境电商、海外社媒运营、账号管理的朋友们，你的美区静态ISPIP储备够了吗？LinkStatic黑五期间搞点实在福利！🎁**免费送4条美国静态ISPIP，7天不限量套餐！官网价格2$**0门槛，成本低，现在直接送给大家🇺🇸美区ISP原生网络环境⚡静态独享IP，稳定持久在线🚀7天不限量流量",
+   "url": "https://www.deepflood.com/post-39433-1",
+   "category": "cloud",
+   "obtain": "free",
+   "source": "rss-deepflood",
+   "score": 72,
+   "published_at": "2026-12-02T10:02:31.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "测试本地模型，给各位佬体验体验（下播）",
+   "summary": "配置Base URL : https://room-voltage-spirituality-examines.trycloudflare.com/v1 Model: welm/welm-v4.6-flash-latest 密钥：minitool-local 9 个帖子 - 9 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3287521",
    "category": "ai",
    "obtain": "free",
-   "source": "rss-nodeloc",
+   "source": "linuxdo-welfare",
    "score": 72,
-   "published_at": "2026-12-01T15:14:13.000Z",
+   "published_at": "2026-12-02T08:24:41.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "动态IP1G福利，速刷 全球范围",
+   "summary": "proxy.relaysproxy.com:81:user_079e1379b8-session-6nbndwjm-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-session-8xx3entu-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-session-ddr77p6m-time-30m:e8310ce444867820 proxy.relaysproxy.com:81:user_079e1379b8-sessio…",
+   "url": "https://linux.do/t/topic/3282661",
+   "category": "cloud",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-01T13:45:36.000Z",
    "expires_at": null
   },
   {
@@ -762,6 +707,17 @@
    "expires_at": null
   },
   {
+   "title": "限量免费deepseek-v4.1-flash-1017",
+   "summary": "打野到的新渠道，给mjj们试试水，速度不是很快 地址：https://www.dahanxingbang.com/v1（域名未备案，国内网络可能无法使用） 备用地址：https://ai.dahanxingbang.dpdns.org/v1 模型名称：deepseek/deepseek-v4.1-flash-1017-free apikey：[redacted]…",
+   "url": "https://www.nodeloc.com/t/119926",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-nodeloc",
+   "score": 72,
+   "published_at": "2026-11-29T07:38:56.000Z",
+   "expires_at": null
+  },
+  {
    "title": "免费的神秘老韩ai",
    "summary": "https://docs.exaone.ai/ 韩国ai，可以免费通过API调用。 听说性能不错，和ds有的一拼。 但就是只支持英韩语，还是纯文本，挺神奇的，各位没事可以去试试看，反正是免费的。",
    "url": "https://www.nodeloc.com/t/119805",
@@ -806,25 +762,14 @@
    "expires_at": null
   },
   {
-   "title": "50 欧元 Dataforest Cloud 信用额度",
-   "summary": "50 欧元 Dataforest Cloud 信用额度",
-   "url": "https://t.me/s/nodeseekc/1037808",
+   "title": "Cloud Run — 2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of",
+   "summary": "2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of compute time, 1 GB network egress from North America per month",
+   "url": "https://cloud.google.com/run",
    "category": "cloud",
    "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 72,
-   "published_at": "2026-11-27T13:02:44.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "一觉醒来，哈基米1 折 Ultra20x 变 Free，享年56小时",
-   "summary": "一觉醒来，哈基米1 折 Ultra20x 变 Free，享年56小时",
-   "url": "https://t.me/s/nodeseekc/1036004",
-   "category": "ai",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 72,
-   "published_at": "2026-11-27T01:51:31.000Z",
+   "source": "github-free-for-dev",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -834,8 +779,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 72,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -845,8 +790,8 @@
    "category": "ai",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 72,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -856,8 +801,41 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 72,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "DynamoDB — 25GB NoSQL DB",
+   "summary": "25GB NoSQL DB",
+   "url": "https://aws.amazon.com/dynamodb",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Cosmos DB — 25GB storage and 1000 RUs of provisioned throughput",
+   "summary": "25GB storage and 1000 RUs of provisioned throughput",
+   "url": "https://azure.microsoft.com/services/cosmos-db",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Storage — 100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage",
+   "summary": "100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage, 2x64GB SSD (12mo)",
+   "url": "https://azure.microsoft.com/services/storage",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -867,8 +845,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 72,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -878,8 +856,19 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 72,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 71,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "白嫖 $30 云电脑 Prized，不用绑卡",
+   "summary": "Prized 是给 AI Agent 用的云电脑。 它有什么： 终端、文件、桌面、全都有，网页上就能看画面、操作 5 个地区：美国俄勒冈、加州、弗吉尼亚、俄亥俄、欧洲法兰克福 盒子（Box）是长期用的电脑，文件、软件、登录都留着；沙箱（Sandbox）是一次性的临时机器，跑完就删，适合跑代码、做实验 不用的时候点 Pause 暂停，只收一点点磁盘钱，唤醒也很快 能干啥： 让 Agent 在上面跑项目、跑测试、修 bug 起个网站、API…",
+   "url": "https://www.nodeloc.com/t/120179",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 71,
+   "published_at": "2026-12-01T02:30:26.000Z",
    "expires_at": null
   },
   {
@@ -894,26 +883,15 @@
    "expires_at": null
   },
   {
-   "title": "分享个魔戒的节点",
-   "summary": "魔戒 📊 流量详情: 80.69GB / 130.00GB 🟢 流量充足 📈 使用进度: [⬢⬢⬢⬢⬢⬢⬢⬡⬡⬡⬡⬡] 62.1% 📦 剩余可用: 49.31GB 🗓️ 过期时间: 长期有效 ⏳ 剩余时间: 长期有效https://mojie.[redacted]?[redacted]",
-   "url": "https://www.nodeloc.com/t/119883",
+   "title": "App Engine — 28 frontend instance hours per day, nine backend instance hours per day",
+   "summary": "28 frontend instance hours per day, nine backend instance hours per day",
+   "url": "https://cloud.google.com/appengine",
    "category": "cloud",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 70,
-   "published_at": "2026-11-28T17:37:49.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "3900万token免费领一年，速来",
-   "summary": "你还在没有免费API而发愁吗？ 大家好！腾讯云 TokenHub 放了个福利：56 个模型，每个送 100 万 token，免费用一年。 有多少？39 个包按 token 计价——32 个语言模型、3 个多模态、4 个向量，合计 3900 万。一篇 2000 字推文改三遍约 1 万 token，一个模型就够改 100 篇。剩下 17 个视觉/3D 按积分给。 有人说了，再多过期了也没用啊，但它最值钱的不是\"多\"，是\"一年有效期\" 如何领取： 访问腾讯云，进入模型广场，右上角点击新用户免费体验。即可领取 三个提醒： 一、领取窗口到 12 月 31 日，额度从你点\"领取\"那天起算 365 天，不…",
-   "url": "https://zhuanlan.zhihu.com/p/2109693282985033942",
-   "category": "ai",
    "obtain": "conditional",
-   "source": "zhihu-search",
+   "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-27T11:40:55.249Z",
-   "expires_at": "2026-12-31T15:59:59.000Z"
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
   },
   {
    "title": "Google Colab — Free Jupyter Notebooks development environment.",
@@ -923,7 +901,7 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -934,18 +912,128 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Lambda — 1 million requests/month",
+   "summary": "1 million requests/month",
+   "url": "https://aws.amazon.com/lambda",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "App Service — 10 web, mobile, or API apps (60 CPU minutes/day)",
+   "summary": "10 web, mobile, or API apps (60 CPU minutes/day)",
+   "url": "https://azure.microsoft.com/services/app-service",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Functions — 1 million requests per month",
+   "summary": "1 million requests per month",
+   "url": "https://azure.microsoft.com/services/functions",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Active Directory — 500,000 objects",
+   "summary": "500,000 objects",
+   "url": "https://azure.microsoft.com/services/active-directory",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Active Directory B2C — 50,000 monthly stored users",
+   "summary": "50,000 monthly stored users",
+   "url": "https://azure.microsoft.com/services/active-directory/external-identities/b2c",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
    "title": "Azure DevOps — 5 active users, unlimited private Git repos",
    "summary": "5 active users, unlimited private Git repos",
    "url": "https://azure.microsoft.com/services/devops",
-   "category": "dev",
+   "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Microsoft IoT Hub — 8,000 messages per day",
+   "summary": "8,000 messages per day",
+   "url": "https://azure.microsoft.com/services/iot-hub",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Notification Hubs — 1 million push notifications",
+   "summary": "1 million push notifications",
+   "url": "https://azure.microsoft.com/services/notification-hubs",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Static Web Apps — Build, deploy, and host static apps and serverless functions with free SSL, Auth",
+   "summary": "Build, deploy, and host static apps and serverless functions with free SSL, [redacted], and custom domains",
+   "url": "https://azure.microsoft.com/pricing/details/app-service/static",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Event Grid — 100K ops/month",
+   "summary": "100K ops/month",
+   "url": "https://azure.microsoft.com/services/event-grid",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Service Bus — 750 hours and 13 million operations Standard tier base unit (12mo)",
+   "summary": "750 hours and 13 million operations Standard tier base unit (12mo)",
+   "url": "https://azure.microsoft.com/products/service-bus",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -956,7 +1044,7 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -967,7 +1055,18 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Workers KV — 100k read requests per day, 1000 write requests per day, 1000 delete requests pe",
+   "summary": "100k read requests per day, 1000 write requests per day, 1000 delete requests per day, 1000 list requests per day, 1 GB stored data",
+   "url": "https://developers.cloudflare.com/kv",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -978,7 +1077,40 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 70,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "Queues — 1 million operations per month",
+   "summary": "1 million operations per month",
+   "url": "https://developers.cloudflare.com/queues",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 70,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "免费使用Minimax生图和视频",
+   "summary": "x上看到的，https://flovia.dev/",
+   "url": "https://www.nodeloc.com/t/120283",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-nodeloc",
+   "score": 70,
+   "published_at": "2026-12-01T15:14:13.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "分享个魔戒的节点",
+   "summary": "魔戒 📊 流量详情: 80.69GB / 130.00GB 🟢 流量充足 📈 使用进度: [⬢⬢⬢⬢⬢⬢⬢⬡⬡⬡⬡⬡] 62.1% 📦 剩余可用: 49.31GB 🗓️ 过期时间: 长期有效 ⏳ 剩余时间: 长期有效https://mojie.[redacted]?[redacted]",
+   "url": "https://www.nodeloc.com/t/119883",
+   "category": "cloud",
+   "obtain": "free",
+   "source": "rss-nodeloc",
+   "score": 70,
+   "published_at": "2026-11-28T17:37:49.000Z",
    "expires_at": null
   },
   {
@@ -993,17 +1125,6 @@
    "expires_at": null
   },
   {
-   "title": "快来薅腾讯云的免费Token了！DeepSeek、Kimi、MiniMax都能领，有效期1年",
-   "summary": "腾讯云大模型服务平台 TokenHub 正在给新用户发免费额度， 所有语言模型每个 100 万 Tokens，领了能用一年 。DeepSeek、Kimi、MiniMax、GLM、混元、MiMo、Step 这些主流模型都在名单里。 一、能领到什么 语言模型34个（Kimi、GLM、DeepSeek、MiniMax、Step、混元都有）每个能领100万token 视觉模型13个，这个就比较抠门了，送的是积分 多模态的3个 向量模型4个 语音模型没有。 二、两个时间，记牢 活动截止：2026 年 12 月 31 日。 过了这个点还能不能领，要看官方后续安排。 额度有效期：领取后 1 年。 从领取那…",
-   "url": "https://zhuanlan.zhihu.com/p/2101620244955645242",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 69,
-   "published_at": "2026-11-26T17:32:15.858Z",
-   "expires_at": "2026-12-31T15:59:59.000Z"
-  },
-  {
    "title": "华硕电脑免费领3个月哈基米",
    "summary": "活动地址https://www.asus.com/content/asus-googleai/我看好像只要有sn码就可以了（没有华硕电脑的，去旗舰店抄sn码？？？不知道可不可以）",
    "url": "https://www.nodeseek.com/post-1088967-1",
@@ -1015,25 +1136,25 @@
    "expires_at": null
   },
   {
-   "title": "WorkBuddy 免费积分怎么领？500 补偿、1600 成长任务和每日签到攻略",
-   "summary": "汐汐的数码日记：七、领完以后，还要看积分有效期 免费积分也不是领到就能一直存着。 官方积分文档说明，月度积分当月有效，不累积结转",
-   "url": "https://zhuanlan.zhihu.com/p/2095304996975818311",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 68,
-   "published_at": "2026-11-27T03:35:14.174Z",
-   "expires_at": null
-  },
-  {
    "title": "CodeCommit — 5 active users, 5k repositories/account, 50GB storage/month and 10K requests/mon",
    "summary": "5 active users, 5k repositories/account, 50GB storage/month and 10K requests/month",
    "url": "https://aws.amazon.com/codecommit",
    "category": "dev",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 68,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 67,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "字节Trae账号40元额度羊毛福利",
+   "summary": "通过链接按照流程可领取： 数字员工应用工作坊 39 个帖子 - 26 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3284240",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 67,
+   "published_at": "2026-12-02T00:46:43.000Z",
    "expires_at": null
   },
   {
@@ -1048,6 +1169,50 @@
    "expires_at": null
   },
   {
+   "title": "Medbuddy可以领取99元Pro订阅，含deepseek flash",
+   "summary": "转自官方： Medbuddy：https://medbuddy.me/完成注册并登录，输入官方活动邀请码UCAS1978，即可获得价值99的Pro会员一个月，数量仅限前1500人，先到先得。 然后就是手机号注册即可，模型有medbuddy-mini、medbuddy-plus、deepseek-flash、medbuddy-imag 确实是真的给了（我刚刚注册了，可惜不知道为啥nodeloc App现在上传图片有点问题） 有用的话点个赞…",
+   "url": "https://www.nodeloc.com/t/119900",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 67,
+   "published_at": "2026-11-29T04:03:13.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "ScaleDown 的任务 API 12 月免费，能做提取和摘要",
+   "summary": "ScaleDown官方文档写了12月免费，登录后在后台建个APIKey就能调。一共5个任务模型，可以从文本里提取字段、做分类和摘要，也能压缩上下文或选择工具调用。要从长文里捞几个字段，可以直接用Extract。官方文档：https://docs.scaledown.ai/introduction",
+   "url": "https://www.nodeseek.com/post-1101644-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 66,
+   "published_at": "2026-12-02T16:02:31.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【没有了】35份GPT，0.1x,每份5刀=50刀，5积分可领总计1750刀",
+   "summary": "5刀GPT兑换码 - LINUX DO CDK 领过的佬不要领了哦，用不了 重要的事说三遍： 只能在codex中使用 只能在codex中使用 只能在codex中使用 友善使用，不要破甲蒸馏 友善使用，不要破甲蒸馏 友善使用，不要破甲蒸馏 0.1倍是模型基础计费已经0.1x了，所以分组倍率还是1 0.1倍是模型基础计费已经0.1x了，所以分组倍率还是1 0.1倍是模型基础计费已经0.1x了，所以分组倍率还是1 后面不发了，老是被举报 16 个帖子 - 8 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3288734",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 66,
+   "published_at": "2026-12-02T12:13:44.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "哦鲸鲸公益 送1个Qoder Pro 月卡 2000积分",
+   "summary": "公益发帖模板 （点击了解更多详细信息） 公益站主站： 哦鲸鲸公益 主贴 福利羊毛 公益发帖模板 公益站主站： [preview-ejj-v3.1] linuxdo直接注册登录 由于是个人运营，所以可能运营时间和稳定性不会太好，大家见谅 兑换码我会每天随机放出，大家当作备用临时使用就行，建议不要当主力 而且本站也是反代一些项目，所以可能会频繁碰429 大家不要嫌弃啊 我会积极找渠道放到站点 大家也可以告诉我一些渠道 我会加到里面的 本站为纯公益 由于站长… 再放100个兑换码 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单…",
+   "url": "https://linux.do/t/topic/3284072",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 66,
+   "published_at": "2026-12-01T23:46:28.000Z",
+   "expires_at": null
+  },
+  {
    "title": "邪修白嫖华硕Google AI Pro三个月免费会员脚本暴露的问题[华硕机主必看]",
    "summary": "叠甲 （点击了解更多详细信息） 全篇无AI，可以放心食用 原帖 （点击了解更多详细信息） 又熬了一夜，昨晚本来洗个澡就想休息的，结果看到了一条帖子 邪修白嫖华硕Google AI Pro三个月免费会员脚本 不是，绑的还是我的asus，但是别人还是成功兑换了，别人不需要绑，只需要知道sn和cn就能直接对华硕服务器发请求拿到offer，至少在我现在知道的消息来说是这样的 按理来说，正常一人一台机器，或者即使两到三台机器去绑定会员，怎么会把华硕的服务器干成这样？ 华硕这个活动一直有一个Activity List的接口，最开始我写工具发现这个接口的时候，没往漏洞那方面想，单纯就把它当成一个用来看这台…",
    "url": "https://linux.do/t/topic/3277028",
@@ -1059,47 +1224,14 @@
    "expires_at": null
   },
   {
-   "title": "【公益推广】【免费福利】只要帖子在，持续0元购，共享的是自己几个号的官方额度，用完重置继续0元购",
-   "summary": "小弟新来请大神们多支持！ 上一个项目基本上结束了，手里几个号的额度用不完了，免费分享给大佬们，希望大佬多多指教！ 手里还有好几个重置的按钮，用完就bank重置。 num.cc 好几个号，就不一一例举了： 使用流程： 1.先登录网站，然后选择要使用的免费资源，进入“交易市场”，点击右侧的“查看并购买”加入到自己的可用池中。不需要充值！不需要账户有余额！不需要付费！ 2.创建key，注意要选择key的类型，key分两类，一个是支持api形式的资源，一个是支持官网账号订阅类的资源，一定要注意区分。 3.选择key的对应资源，选择可用资源给key，再发起调用即可。 本帖使用社区公益推广，符合推广要求…",
-   "url": "https://linux.do/t/topic/3253673",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 66,
-   "published_at": "2026-11-27T01:41:07.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "CodeBuild — 100min of build time/month",
-   "summary": "100min of build time/month",
-   "url": "https://aws.amazon.com/codebuild",
-   "category": "dev",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 66,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "CodePipeline — 1 active pipeline/month",
-   "summary": "1 active pipeline/month",
-   "url": "https://aws.amazon.com/codepipeline",
-   "category": "dev",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 66,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "哦鲸鲸公益 主贴",
-   "summary": "公益发帖模板 （点击了解更多详细信息） 公益站主站： ejj.cc.cd New API Unified AI API gateway and admin dashboard. linuxdo直接注册登录 由于是个人运营，所以可能运营时间和稳定性不会太好，大家见谅 兑换码我会每天随机放出，大家当作备用临时使用就行，建议不要当主力 而且本站也是反代一些项目，所以可能会频繁碰429 大家不要嫌弃啊 我会积极找渠道放到站点 大家也可以告诉我一些渠道 我会加到里面的 本站为纯公益 由于站长还在当牛马，所以可能平时回复的时间会比较少，处理问题也只能在晚上，所以大家可以发留言或者等我在线和我互动 （和我…",
-   "url": "https://linux.do/t/topic/3282593",
-   "category": "ai",
+   "title": "100g订阅节点链接发放",
+   "summary": "cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 6 个帖子 - 5 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3284146",
+   "category": "cloud",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
    "score": 65,
-   "published_at": "2026-12-01T13:36:04.000Z",
+   "published_at": "2026-12-02T00:19:48.000Z",
    "expires_at": null
   },
   {
@@ -1169,91 +1301,25 @@
    "expires_at": null
   },
   {
-   "title": "🚀 pirouter.ai 黑五福利：领取你的 $20，完成一个小项目",
-   "summary": "老朋友，回 pirouter.ai 领取你的宝箱了 pirouter 团队来送个福利消息：以前用过 pirouter 的朋友，现在登录原领地可能已经有一只宝箱可以领取了。 不用找搭子助力。第一阶是 20% 的阶梯奖励，累计 $20 Gift Credits，足够开发一个小项目了。 这里看活动说明： 成就领地 — 日常调用最高领 $20 Gift Credits | pirouter 。 1 个帖子 - 1 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3258463",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 65,
-   "published_at": "2026-11-27T11:05:52.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "分享一个订阅链接",
-   "summary": "新人第一次发帖，如果违规，请管理大大指正，订阅还剩下100 GB 蹬完为止 https://43.129.78.33:[redacted]?[redacted] 2 个帖子 - 2 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3257668",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 65,
-   "published_at": "2026-11-27T09:28:05.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Qoder 福利，报名领取 Ultra 订阅，价值 $200",
-   "summary": "门槛：报名提交GitHub项目与项目介绍，这块可交给 AI 编写下！ URL： https://qoder.com/zh/open-source-activity 14 个帖子 - 12 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3255048",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 65,
-   "published_at": "2026-11-27T03:48:30.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "黑五有订购谷歌ai pro的可以每月领取10刀赠金",
-   "summary": "黑五有订购谷歌ai pro的可以每月领取10刀赠金",
-   "url": "https://t.me/s/nodeseekc/1036261",
+   "title": "千问办公送pro会员，可用glm5.4 k3.1pro，可magpie反代",
+   "summary": "千问办公送pro会员，可用glm5.4 k3.1pro，可magpie反代",
+   "url": "https://t.me/s/nodeseekc/1051917",
    "category": "ai",
    "obtain": "conditional",
    "source": "tg-cn-deals",
-   "score": 65,
-   "published_at": "2026-11-27T03:13:23.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "华为开发者大赛领咖啡券",
-   "summary": "2026华为开发者大赛·小红书Skill创新赛为参赛选手准备了额外的咖啡券 参加活动并上传作业即可 5 个帖子 - 5 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3254327",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 65,
-   "published_at": "2026-11-27T02:40:40.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "记录一下gpt免费一个月团队开通成功",
-   "summary": "上班打开 Muse，弹了条通知，说 OpenAI 发来一封邮件。抱着试一试的心态点进去，发现还真是 0 元——用论坛的转长链指令加 U 卡，成功开通。最后附上邮件里面的开通链接各位佬试试可不可以 邮件中的开通地址 9 个帖子 - 5 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3253963",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 65,
-   "published_at": "2026-11-27T02:08:54.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "硅基流动送券了：16 元，模型、图像、语音都能花",
-   "summary": "硅基流动实名认证专享礼：首次完成有效实名，就能领 16 元全平台通用代金券，领取后 180 天内都能花，模型调用、图像、语音全通用。 一个 API 接 100+ 主流模型，低延迟高并发，1000 万用户、1.3 万家企业客户在用。 活动到 2026 年 12 月 31 日，注册后完成实名，再回到活动页领取即可。 注册链接：https://cloud.siliconflow.cn/i/uwo4cJjJ",
-   "url": "https://www.nodeloc.com/t/119608",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 65,
-   "published_at": "2026-11-26T16:25:54.000Z",
-   "expires_at": "2026-12-31T15:59:59.000Z"
-  },
-  {
-   "title": "免费白嫖 AI 接口！",
-   "summary": "无需绑卡注册 neo.fpt.ai，立享 $1 免费额度 + 无限次 Playground 对话 Playground: 速率限制为 2 RPM（每分钟最多 2 次请求 想找低门槛、免绑卡的 AI API 测试平台？可以试试 neo.fpt.ai。新用户注册流程非常简单，无需绑定信用卡即可直接体验大模型能力。 9 个帖子 - 5 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3283009",
-   "category": "opensource",
-   "obtain": "conditional",
-   "source": "linuxdo-develop",
    "score": 64,
-   "published_at": "2026-12-01T14:50:06.000Z",
+   "published_at": "2026-12-02T14:07:35.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "阶跃星辰 Step Code 桌面端 登录送 200M credits",
+   "summary": "点击领取，会提示账号需要实名制，点击去认证实名后可领取 可用模型列表 17 个帖子 - 16 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3287183",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 64,
+   "published_at": "2026-12-02T07:46:13.000Z",
    "expires_at": null
   },
   {
@@ -1312,6 +1378,17 @@
    "expires_at": null
   },
   {
+   "title": "华硕用户可以领Google AI的会员(仅部分机型)",
+   "summary": "ASUS-GoogleAI｜ASUS USA 具体机型可以参考官方界面 5 个帖子 - 5 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3266477",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 64,
+   "published_at": "2026-11-29T03:07:18.000Z",
+   "expires_at": null
+  },
+  {
    "title": "有佬友关注过OpenKodo不？注册免费送10美元余额，专业版还打5折对标opencode go",
    "summary": "OpenKodo OpenKodo OpenKodo — Claude, GPT, DeepSeek and GLM in one subscription OpenKodo is a $9.9 coding-agent subscription for frontier models from Anthropic, OpenAI, DeepSeek and Zhipu, plus Seedance, Kling and Wan video. Vendor-standard APIs through our upstream partners, full context windows wh…",
    "url": "https://linux.do/t/topic/3265600",
@@ -1334,25 +1411,14 @@
    "expires_at": null
   },
   {
-   "title": "晚间国模继续",
-   "summary": "url：https://api.vicub.com/v1 API [redacted] NL站佬们 周末开心！ 非推广 不要注册，只是福利，直接用就行，Key需解码",
-   "url": "https://www.nodeloc.com/t/119703",
-   "category": "ai",
+   "title": "阿里也端出了自家的 Bot",
+   "summary": "Qoder 新上线的 QBot 常驻云端，每人配一台 4 核 8G 的云电脑。 拉新是真舍得： 试用一下 Word 或 Excel 插件，送 10 元天猫超市卡； 连续用满三天，再送 18 元咖啡免单卡。 会员三档：59、169、559。 羊毛薅完，已卸载。 qoder.cn",
+   "url": "https://www.nodeloc.com/t/120395",
+   "category": "cloud",
    "obtain": "conditional",
    "source": "rss-nodeloc",
-   "score": 64,
-   "published_at": "2026-11-27T11:48:29.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "火山coding plan lite 还剩三天",
-   "summary": "买了基本没怎么用，只花了6%，用不完了 API：[redacted] openai: https://ark.cn-beijing.volces.com/api/coding/v3 anthropic: https://ark.cn-beijing.volces.com/api/coding 1 个帖子 - 1 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3254737",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 64,
-   "published_at": "2026-11-27T03:24:11.000Z",
+   "score": 63,
+   "published_at": "2026-12-02T08:14:56.000Z",
    "expires_at": null
   },
   {
@@ -1378,6 +1444,17 @@
    "expires_at": null
   },
   {
+   "title": "免费白嫖 AI 接口！",
+   "summary": "无需绑卡注册 neo.fpt.ai，立享 $1 免费额度 + 无限次 Playground 对话 Playground: 速率限制为 2 RPM（每分钟最多 2 次请求 想找低门槛、免绑卡的 AI API 测试平台？可以试试 neo.fpt.ai。新用户注册流程非常简单，无需绑定信用卡即可直接体验大模型能力。 9 个帖子 - 5 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3283009",
+   "category": "opensource",
+   "obtain": "conditional",
+   "source": "linuxdo-develop",
+   "score": 62,
+   "published_at": "2026-12-01T14:50:06.000Z",
+   "expires_at": null
+  },
+  {
    "title": "step-5:free Available in One AI API Key 100% free",
    "summary": "https://oneaiapikey.com/rankings Experience frontier level performance, 100 requests/day ZDR | NO card | NO Rate Limiting It's a far better model than DeepSeek 4.1 V1 flash 1017",
    "url": "https://www.nodeloc.com/t/120222",
@@ -1389,36 +1466,14 @@
    "expires_at": null
   },
   {
-   "title": "TierHive - Cyber Monday - FREE tokens - a bit of a chat - Updates & Merry Christmas!",
-   "summary": "Karma gated section 1. Upvote the post on the forum to reveal it. Happy Cyber Monday. Nothing to spend here, just gifts x 1000, available for 24 hours for existing or new users. Free TierHive tokens for all the amazing support and feedback this year, as well as a frankly INSANE amount of tokens pur…",
-   "url": "https://lowendspirit.com/discussion/11725/tierhive-cyber-monday-free-tokens-a-bit-of-a-chat-updates-merry-christmas",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-lowendspirit",
-   "score": 62,
-   "published_at": "2026-11-30T12:00:02.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "新人发帖！！croli！！薅opus5.5！！",
-   "summary": "https://www.croli.net/?code=ZPO0CJTS4H首登有2000积分，先在这个链接注册号，然后使用agent2api或者magpie里插件搜croli安装即可使用！看到就回复！",
-   "url": "https://www.deepflood.com/post-39394-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-deepflood",
-   "score": 62,
-   "published_at": "2026-11-27T13:54:31.000Z",
-   "expires_at": null
-  },
-  {
    "title": "Cloud Firestore — 1GB storage, 50,000 reads, 20,000 writes, 20,000 deletes per day",
    "summary": "1GB storage, 50,000 reads, 20,000 writes, 20,000 deletes per day",
    "url": "https://cloud.google.com/firestore",
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1428,8 +1483,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1439,8 +1494,8 @@
    "category": "dev",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1450,19 +1505,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cloud Run — 2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of",
-   "summary": "2 million requests per month, 360,000 GB-seconds memory, 180,000 vCPU-seconds of compute time, 1 GB network egress from North America per month",
-   "url": "https://cloud.google.com/run",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1472,41 +1516,19 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
-   "title": "DynamoDB — 25GB NoSQL DB",
-   "summary": "25GB NoSQL DB",
-   "url": "https://aws.amazon.com/dynamodb",
+   "title": "Load Balancer — 750 hours, 15GB data processing and 5 rules (12mo)",
+   "summary": "750 hours, 15GB data processing and 5 rules (12mo)",
+   "url": "https://azure.microsoft.com/services/load-balancer",
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cosmos DB — 25GB storage and 1000 RUs of provisioned throughput",
-   "summary": "25GB storage and 1000 RUs of provisioned throughput",
-   "url": "https://azure.microsoft.com/services/cosmos-db",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Storage — 100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage",
-   "summary": "100GB LRS transactions (Azure Files), 5GB Blob storage, 10GB LRS Archive Storage, 2x64GB SSD (12mo)",
-   "url": "https://azure.microsoft.com/services/storage",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1516,8 +1538,19 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 62,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 61,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "TierHive - Cyber Monday - FREE tokens - a bit of a chat - Updates & Merry Christmas!",
+   "summary": "Karma gated section 1. Upvote the post on the forum to reveal it. Happy Cyber Monday. Nothing to spend here, just gifts x 1000, available for 24 hours for existing or new users. Free TierHive tokens for all the amazing support and feedback this year, as well as a frankly INSANE amount of tokens pur…",
+   "url": "https://lowendspirit.com/discussion/11725/tierhive-cyber-monday-free-tokens-a-bit-of-a-chat-updates-merry-christmas",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-lowendspirit",
+   "score": 61,
+   "published_at": "2026-11-30T12:00:02.000Z",
    "expires_at": null
   },
   {
@@ -1532,36 +1565,14 @@
    "expires_at": null
   },
   {
-   "title": "App Engine — 28 frontend instance hours per day, nine backend instance hours per day",
-   "summary": "28 frontend instance hours per day, nine backend instance hours per day",
-   "url": "https://cloud.google.com/appengine",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
    "title": "Cloud Functions — 2 million invocations per month (includes both background and HTTP invocations)",
    "summary": "2 million invocations per month (includes both background and HTTP invocations)",
    "url": "https://cloud.google.com/functions",
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Google Kubernetes Engine — No cluster management fee for one zonal cluster. Each user node is charged at st",
-   "summary": "No cluster management fee for one zonal cluster. Each user node is charged at standard Compute Engine pricing",
-   "url": "https://cloud.google.com/kubernetes-engine",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1571,19 +1582,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Lambda — 1 million requests/month",
-   "summary": "1 million requests/month",
-   "url": "https://aws.amazon.com/lambda",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1593,8 +1593,19 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "SES — 3.000 messages/month (6mo)",
+   "summary": "3.000 messages/month (6mo)",
+   "url": "https://aws.amazon.com/ses",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1604,52 +1615,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "App Service — 10 web, mobile, or API apps (60 CPU minutes/day)",
-   "summary": "10 web, mobile, or API apps (60 CPU minutes/day)",
-   "url": "https://azure.microsoft.com/services/app-service",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Functions — 1 million requests per month",
-   "summary": "1 million requests per month",
-   "url": "https://azure.microsoft.com/services/functions",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Active Directory — 500,000 objects",
-   "summary": "500,000 objects",
-   "url": "https://azure.microsoft.com/services/active-directory",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Active Directory B2C — 50,000 monthly stored users",
-   "summary": "50,000 monthly stored users",
-   "url": "https://azure.microsoft.com/services/active-directory/external-identities/b2c",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1659,41 +1626,8 @@
    "category": "dev",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Microsoft IoT Hub — 8,000 messages per day",
-   "summary": "8,000 messages per day",
-   "url": "https://azure.microsoft.com/services/iot-hub",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Notification Hubs — 1 million push notifications",
-   "summary": "1 million push notifications",
-   "url": "https://azure.microsoft.com/services/notification-hubs",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Static Web Apps — Build, deploy, and host static apps and serverless functions with free SSL, Auth",
-   "summary": "Build, deploy, and host static apps and serverless functions with free SSL, [redacted], and custom domains",
-   "url": "https://azure.microsoft.com/pricing/details/app-service/static",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1703,8 +1637,8 @@
    "category": "ai",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1714,8 +1648,8 @@
    "category": "ai",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1725,41 +1659,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Event Grid — 100K ops/month",
-   "summary": "100K ops/month",
-   "url": "https://azure.microsoft.com/services/event-grid",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Workers KV — 100k read requests per day, 1000 write requests per day, 1000 delete requests pe",
-   "summary": "100k read requests per day, 1000 write requests per day, 1000 delete requests per day, 1000 list requests per day, 1 GB stored data",
-   "url": "https://developers.cloudflare.com/kv",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
-   "expires_at": null
-  },
-  {
-   "title": "Queues — 1 million operations per month",
-   "summary": "1 million operations per month",
-   "url": "https://developers.cloudflare.com/queues",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 60,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 59,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1774,50 +1675,6 @@
    "expires_at": null
   },
   {
-   "title": "Trae不开机每天自动签到免费领积分",
-   "summary": "马佳彬：很早之前就有小伙伴想让老马出一期，Trae的每天自动签到领免费积分的教程。思路跟之前分享的WorkBuddy的教程是一样",
-   "url": "https://zhuanlan.zhihu.com/p/2100883405793772030",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 59,
-   "published_at": "2026-11-27T03:35:14.174Z",
-   "expires_at": null
-  },
-  {
-   "title": "送8800额度，豆包工作为什么要请全国网民免费用？",
-   "summary": "8月底推出豆包工作后，豆包几乎每个月都会免费给用户发福利。最近豆包又推出新一轮福利活动：所有用户累计签到30天可得8800额度，比标准套餐四周提供的8400额度还多，量大管饱。这个活动在豆包电脑版和豆包工作电脑版上都可使用，付费用户也不会觉得遭“背刺”，因为额度同样大幅增加了。 要知道，相比聊天、问答、翻译等日用功能而言，办公AI承载的任务往往更加复杂、会消耗更多Token。进入Agent时代后，AI可直接操作浏览器、处理本地文件、后台长时间值班甚至自主完成整个工作流程，Token消耗数量更是与日俱增。 额度，额度，更多的额度，成了用户的普遍需求——不论是付费还是免费用户。 所以豆包这次送出…",
-   "url": "https://zhuanlan.zhihu.com/p/2100925027617092305",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 59,
-   "published_at": "2026-11-26T17:32:15.858Z",
-   "expires_at": null
-  },
-  {
-   "title": "豆包又赠送免费 AI 额度了。",
-   "summary": "又一个免费薅羊毛的好消息来了，豆包最近又推出了一系列的免费福利。首先就是类似 WorkBuddy 的套路，每天登录签到送积分。 不管你是新用户还是老用户，只要是登录豆包电脑版或者豆包工作电脑版，都可以每日签到领取 200 额度，共计 30 天可领取 8800 额度。 另外，还有了每日任务，点击自己头像就可以看到免费用豆包的选项，在电脑版里打开就可以看到相应的任务。 任务的基本玩法和 WorkBuddy 基本差不多，都是参与体验相关的功能并解锁相应的额度，作为一个可以免费薅羊毛的福利，而且任务完成也相对比较简单，大家可以根据实际去完成。 从之前的数据报告来说，WorkBuddy 基本占据了办公…",
-   "url": "https://zhuanlan.zhihu.com/p/2100001012215977528",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 59,
-   "published_at": "2026-11-26T17:32:15.858Z",
-   "expires_at": null
-  },
-  {
-   "title": "WorkBuddy 怎么获取免费积分？",
-   "summary": "小看山z0c9tR：有一整套“免费积分”获取路径，每天顺手点几下，一个月也能攒下不少积分。这篇就把能领的免费积分方式整理成一份攻略",
-   "url": "https://zhuanlan.zhihu.com/p/2083190160938872857",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "zhihu-search",
-   "score": 58,
-   "published_at": "2026-11-27T03:35:14.174Z",
-   "expires_at": null
-  },
-  {
    "title": "muse助力 免费福利活动｜",
    "summary": "🎁注册送额度👥邀请1人+3次📅首次签到+1次🔥每连续签到3天+1次兑换豪礼：⭐5次机会=10亿成品号💎20次机会=310亿成品号https://t.me/MusePromoteBot?start=ref_7617651200",
    "url": "https://www.deepflood.com/post-39401-1",
@@ -1829,14 +1686,25 @@
    "expires_at": null
   },
   {
-   "title": "Load Balancer — 750 hours, 15GB data processing and 5 rules (12mo)",
-   "summary": "750 hours, 15GB data processing and 5 rules (12mo)",
-   "url": "https://azure.microsoft.com/services/load-balancer",
-   "category": "cloud",
+   "title": "CodeBuild — 100min of build time/month",
+   "summary": "100min of build time/month",
+   "url": "https://aws.amazon.com/codebuild",
+   "category": "dev",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 52,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 55,
+   "published_at": "2026-12-02T05:03:24.767Z",
+   "expires_at": null
+  },
+  {
+   "title": "CodePipeline — 1 active pipeline/month",
+   "summary": "1 active pipeline/month",
+   "url": "https://aws.amazon.com/codepipeline",
+   "category": "dev",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 55,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1846,8 +1714,8 @@
    "category": "cloud",
    "obtain": "conditional",
    "source": "github-free-for-dev",
-   "score": 52,
-   "published_at": "2026-11-26T16:55:57.183Z",
+   "score": 51,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1862,14 +1730,14 @@
    "expires_at": null
   },
   {
-   "title": "【公益推广】APIKey 2000刀额度Gemini4模型",
-   "summary": "用完了 地址： https://apikey.casa Base64: [redacted] 公益声明 完全免费，无收费或赞助：是 已添加 公益推广 标签：是 个人独立运营，非商业机构：是 无 QQ/TG 群组引流：待确认 无非必要网站引流：是 无第三方推广及 AFF：是 无关联商业项目：是 已接入 LINUX DO Connect：是 AI 润色内容已截图展示：是 承诺长期遵守，接受社区监督：是 注意：本站资源是由大厂商提供，数据会用于模型训练，请勿用于正规业务或者有泄露隐私的项目中使用！ 注意：本站资源是由大厂商提供，数据会用于模型训练，请勿用于正规业务或者有泄露隐私的项目中使用！ 注意…",
-   "url": "https://linux.do/t/topic/3258629",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 50,
-   "published_at": "2026-11-27T11:34:36.000Z",
+   "title": "Google Kubernetes Engine — No cluster management fee for one zonal cluster. Each user node is charged at st",
+   "summary": "No cluster management fee for one zonal cluster. Each user node is charged at standard Compute Engine pricing",
+   "url": "https://cloud.google.com/kubernetes-engine",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "github-free-for-dev",
+   "score": 49,
+   "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   },
   {
@@ -1917,17 +1785,6 @@
    "expires_at": null
   },
   {
-   "title": "MengMa AI 生图公益站（最后一天开放注册）",
-   "summary": "宣 （点击了解更多详细信息） 先说重点 MengMa AI 开放注册了一天由于佬太热情了，迫于无奈升级了服务器，导致今儿下午不能用，只能抱歉，恢复邀请码制。 （有其他模型资源会及时上、包括不限于/文本、视频、图片、） 由于本人等级较低之前的帖子不能追加修改说明占用Linux do公共资源说声抱歉，这是我的最后一帖，相信热度过了、帖子沉了，有缘分也能看得到，用得上。 开放注册最后 1 天 （从本帖发布起 24 小时），注册即送 10 余额 ；站内每天可签到，另会不定时发放余额兑换码。1 天后恢复邀请码注册。 项目是个人公益项目，免费使用，无充值、赞助或付费解锁，也没有 QQ、TG 群或 AFF…",
-   "url": "https://linux.do/t/topic/3282939",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 44,
-   "published_at": "2026-12-01T14:36:35.000Z",
-   "expires_at": null
-  },
-  {
    "title": "分享用不完的GPT给大家",
    "summary": "如题 自己搭建的 如果被攻击就关站了 sub2api.dreamking.eu.cc Sub2API - AI API Gateway [redacted] 有人反馈链接异常 自己看看图片 链接后面加V1就行 20 个帖子 - 11 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3271564",
@@ -1961,26 +1818,37 @@
    "expires_at": null
   },
   {
-   "title": "【Cortex公益生图】image2.6生图站 支持 API 调用 支持 GIF",
+   "title": "公益 GIF生图 表情包 完全免费，送500积分兑换码！",
    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容…",
-   "url": "https://linux.do/t/topic/3257960",
+   "url": "https://linux.do/t/topic/3286634",
    "category": "ai",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
    "score": 43,
-   "published_at": "2026-11-27T09:52:39.000Z",
+   "published_at": "2026-12-02T06:44:49.000Z",
    "expires_at": null
   },
   {
-   "title": "Qoder 科研支持计划第一期开放申请",
-   "summary": "无推广 各位学术佬感兴趣可以试试 Qoder科研支持计划面向全球研究生与科研工作者提供Qoder积分资助，在数据分析、代码复现、科研工具开发等研究工作中直接使用全球顶级模型。第一期现已开放，申请时间11月25日至12月20日，名额有限，按提交顺序审核通过后发放。 面向对象：在读硕士生、博士生、博士后，以及高校教职与科研机构研究人员 获得什么：20000 Qoder 国际版顶级模型积分，审核通过后定向发放至你的 Qoder 账号 申请流程： 请使用学校邮箱/科研机构邮箱注册 Qoder 国际版个人账号（积分发放到该账号） 填写本申请表单 等候审核，1-3 个工作日内出结果，短信/邮箱通知 4.…",
-   "url": "https://linux.do/t/topic/3256224",
+   "title": "MengMa AI 生图公益站（最后一天开放注册）",
+   "summary": "宣 （点击了解更多详细信息） 先说重点 MengMa AI 开放注册了一天由于佬太热情了，迫于无奈升级了服务器，导致今儿下午不能用，只能抱歉，恢复邀请码制。 （有其他模型资源会及时上、包括不限于/文本、视频、图片、） 由于本人等级较低之前的帖子不能追加修改说明占用Linux do公共资源说声抱歉，这是我的最后一帖，相信热度过了、帖子沉了，有缘分也能看得到，用得上。 开放注册最后 1 天 （从本帖发布起 24 小时），注册即送 10 余额 ；站内每天可签到，另会不定时发放余额兑换码。1 天后恢复邀请码注册。 项目是个人公益项目，免费使用，无充值、赞助或付费解锁，也没有 QQ、TG 群或 AFF…",
+   "url": "https://linux.do/t/topic/3282939",
    "category": "ai",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
    "score": 43,
-   "published_at": "2026-11-27T06:40:46.000Z",
-   "expires_at": "2027-11-25T15:59:59.000Z"
+   "published_at": "2026-12-01T14:36:35.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【皮皮智绘】生图公益站/支持API/支持青春版/支持NSFW/支持Grok",
+   "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容…",
+   "url": "https://linux.do/t/topic/3270580",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 41,
+   "published_at": "2026-11-29T23:40:36.000Z",
+   "expires_at": null
   },
   {
    "title": "【主贴】流光绘境生图公益站 ---- 新的一个月发点兑换码",
@@ -1989,7 +1857,7 @@
    "category": "ai",
    "obtain": "conditional",
    "source": "linuxdo-welfare",
-   "score": 40,
+   "score": 39,
    "published_at": "2026-12-01T15:15:23.000Z",
    "expires_at": null
   },
@@ -2002,28 +1870,6 @@
    "source": "linuxdo-welfare",
    "score": 39,
    "published_at": "2026-11-29T23:16:13.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "免费生图、聊天公益站",
-   "summary": "注册40额度可以生图，聊天，支持nsfwhttps://wamwuai.com/register?aff=ArUZ",
-   "url": "https://www.nodeseek.com/post-1084128-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeseek",
-   "score": 39,
-   "published_at": "2026-11-27T00:48:53.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "新tg的muse邀请机器人",
-   "summary": "走aff可以得30b，签到一次1-3b大概率可以刷满https://t.me/XiaoFeng_shopBot?start=ref_8962459245",
-   "url": "https://www.nodeseek.com/post-1084052-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeseek",
-   "score": 39,
-   "published_at": "2026-11-27T00:11:14.000Z",
    "expires_at": null
   },
   {
@@ -2057,17 +1903,6 @@
    "source": "linuxdo-welfare",
    "score": 38,
    "published_at": "2026-11-27T14:53:56.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "来蹬6.2！公益站",
-   "summary": "agentrouter已经上架6.2系列a和sol,有注册门槛GitHub满一年.附上我的affhttps://agentrouter.org/register?aff=yNdh",
-   "url": "https://www.deepflood.com/post-39386-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-deepflood",
-   "score": 34,
-   "published_at": "2026-11-26T23:48:49.000Z",
    "expires_at": null
   }
  ]
