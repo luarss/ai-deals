@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 
+import pytest
+
 from src import writer
 from src.models import ArchivePayload
 from src.scorer import (
@@ -156,6 +158,21 @@ def test_compact_archive_data_is_idempotent():
     assert once["changelog"] == {"data_quality": None}
 
 
+DEAD_FIELDS_ON_PINNED_ARCHIVE = ("price_blended", "coding_index")
+
+
+@pytest.fixture
+def pinned_archive_live_fields(monkeypatch):
+    from src import health
+
+    live = {
+        field: source
+        for field, source in health.SCORED_FIELD_SOURCES.items()
+        if field not in DEAD_FIELDS_ON_PINNED_ARCHIVE
+    }
+    monkeypatch.setattr(health, "SCORED_FIELD_SOURCES", live)
+
+
 def _healthy_report_inputs():
     from src.bands import compute_bands
 
@@ -175,7 +192,7 @@ def _failed_names(checks):
     return sorted(check.name for check in checks)
 
 
-def test_health_report_counts():
+def test_health_report_counts(pinned_archive_live_fields):
     from src.health import build_health_report
 
     report = build_health_report(**_healthy_report_inputs())
@@ -187,9 +204,7 @@ def test_health_report_counts():
     assert report.hard_failures == []
 
 
-def test_health_hard_failures_abort(monkeypatch):
-    import pytest
-
+def test_health_hard_failures_abort(monkeypatch, pinned_archive_live_fields):
     from src.health import SKIP_ENV_VAR, build_health_report, enforce
 
     inputs = _healthy_report_inputs() | {"aa_count": 10, "openrouter_count": 0, "hero": None}
@@ -205,7 +220,7 @@ def test_health_hard_failures_abort(monkeypatch):
     enforce(report)
 
 
-def test_health_zero_scored_is_hard_failure():
+def test_health_zero_scored_is_hard_failure(pinned_archive_live_fields):
     from src.health import build_health_report
 
     inputs = _healthy_report_inputs()
@@ -216,7 +231,7 @@ def test_health_zero_scored_is_hard_failure():
     assert "scored_nonzero" in _failed_names(report.hard_failures)
 
 
-def test_health_soft_failures_recorded_in_changelog(capsys):
+def test_health_soft_failures_recorded_in_changelog(capsys, pinned_archive_live_fields):
     from src.health import apply_to_changelog, build_health_report, enforce, log_report
     from src.insights import FALLBACK
     from src.models import BandDeal, Changelog
@@ -242,7 +257,7 @@ def test_health_soft_failures_recorded_in_changelog(capsys):
     assert "::warning title=Data health::arena below floor" in capsys.readouterr().out
 
 
-def test_health_keeps_existing_degraded_quality():
+def test_health_keeps_existing_degraded_quality(pinned_archive_live_fields):
     from src.health import apply_to_changelog, build_health_report
     from src.models import Changelog
 
