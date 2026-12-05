@@ -21,6 +21,29 @@ MIN_MODELS_WITH_INTELLIGENCE = 50
 MIN_MODELS_WITH_AA_PRICE = 50
 MIN_FRONTIER_MODELS = 1
 MIN_BAND_MEMBERS = 1
+MAX_SCORED_FIELD_NULL_PERCENT = 95
+
+SCORED_FIELD_SOURCES: dict[str, str] = {
+    "intelligence_score": "leaderboard",
+    "price_blended": "leaderboard",
+    "coding_index": "leaderboard",
+    "output_speed_tps": "leaderboard",
+    "arena_elo": "arena-text",
+    "arena_coding_elo": "arena-code",
+    "openrouter_price_input": "openrouter",
+}
+
+
+class FieldCoverage(BaseModel):
+    field: str
+    source: str
+    populated: int
+    population: int
+
+    @property
+    def required(self) -> int:
+        minimum_percent = 100 - MAX_SCORED_FIELD_NULL_PERCENT
+        return (self.population * minimum_percent + 99) // 100
 
 
 class HealthCheck(BaseModel):
@@ -43,6 +66,7 @@ class HealthReport(BaseModel):
     insights_length: int
     insights_is_fallback: bool
     hero_present: bool
+    field_coverage: list[FieldCoverage] = Field(default_factory=list)
     checks: list[HealthCheck] = Field(default_factory=list)
 
     @property
@@ -75,9 +99,21 @@ def build_health_report(
         insights_length=len(insights.strip()),
         insights_is_fallback=insights.strip() == INSIGHTS_FALLBACK.strip(),
         hero_present=hero is not None,
+        field_coverage=measure_field_coverage(ranked),
     )
     report.checks = _evaluate_checks(report)
     return report
+
+
+def measure_field_coverage(models: list[MergedModel]) -> list[FieldCoverage]:
+    coverage = []
+    for field, source in SCORED_FIELD_SOURCES.items():
+        population = [model for model in models if source in model.source_pages]
+        populated = sum(1 for model in population if getattr(model, field) is not None)
+        coverage.append(
+            FieldCoverage(field=field, source=source, populated=populated, population=len(population))
+        )
+    return coverage
 
 
 def _check(name: str, value: int, floor: int, severity: str) -> HealthCheck:
@@ -98,6 +134,11 @@ def _evaluate_checks(report: HealthReport) -> list[HealthCheck]:
         _check("frontier", report.frontier_count, MIN_FRONTIER_MODELS, "soft"),
         _check("insights", usable_insights, 1, "soft"),
     ]
+    for coverage in report.field_coverage:
+        if coverage.population:
+            checks.append(
+                _check(f"coverage:{coverage.field}", coverage.populated, coverage.required, "hard")
+            )
     if not report.band_counts:
         checks.append(_check("bands", 0, 1, "soft"))
     for band_id, count in report.band_counts.items():
