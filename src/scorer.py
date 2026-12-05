@@ -5,9 +5,10 @@ anchors are hard-coded constants (not recomputed from the daily pool), so a
 given raw value always maps to the same normalized score regardless of what
 else was scraped — scores are comparable across days and outlier-robust.
 
-Composite deal score: weighted sum of normalised components, with a neutral
-(0.5) imputation for any missing leg so missing data is neither rewarded nor
-punished.
+Composite deal score: weighted sum of normalised value and speed, with a
+neutral (0.5) imputation for any missing leg so missing data is neither
+rewarded nor punished. Artificial Analysis no longer publishes a per-model
+Coding Index, so the AA composite has no coding leg.
 """
 
 from __future__ import annotations
@@ -21,9 +22,8 @@ from src.models import MergedModel
 log = logging.getLogger(__name__)
 
 # Weights for composite_deal_score (must sum to 1.0)
-W_VALUE = 0.50
-W_CODING = 0.30
-W_SPEED = 0.20
+W_VALUE = 5 / 7
+W_SPEED = 2 / 7
 
 # Arena view weights
 W_ARENA_VALUE = 0.50
@@ -33,14 +33,13 @@ W_ARENA_SPEED = 0.20
 # Pinned log-normalization anchors (REF_LO, REF_HI). Day-stable, pool-independent.
 # Changing any of these is a SCORING_VERSION bump (see §6/§8 of spec 05).
 VS_REF = (5.0, 500.0)     # AA value_score
-CV_REF = (5.0, 500.0)     # AA coding_value
 SP_REF = (20.0, 1000.0)   # output_speed_tps
 AV_REF = (50.0, 10000.0)  # arena_value
 AC_REF = (50.0, 10000.0)  # arena_coding_value
 
 NEUTRAL = 0.5             # imputed normalized value for a missing leg
 UPTIME_GATE_PCT = 95.0    # models below this (when data present) are gated out
-SCORING_VERSION = 2       # interpretability marker; mirrored in ArchivePayload
+SCORING_VERSION = 3       # interpretability marker; mirrored in ArchivePayload
 
 # Regex: match "70B", "0.8B", "397B A17B" (MoE — use total params), "27b" etc.
 _PARAM_RE = re.compile(r"(\d+(?:\.\d+)?)\s*[Bb](?:\b|$)")
@@ -118,21 +117,19 @@ def rank_models(models: list[MergedModel]) -> list[MergedModel]:
 
     Each leg is log-normalized against pinned anchors (day-stable), and a
     missing leg is imputed at NEUTRAL (0.5) with fixed weights — no
-    redistribution. A composite is computed only if at least one quality signal
-    is present (speed alone is not a "deal").
+    redistribution. A composite is computed only when value_score is present
+    (speed alone is not a "deal").
     """
     if not models:
         return []
 
     for model in models:
-        # AA composite: require >=1 quality signal (value or coding)
-        if model.value_score is None and model.coding_value is None:
+        if model.value_score is None:
             model.composite_deal_score = None
         else:
-            v = normalize_log(model.value_score, VS_REF)      # imputes NEUTRAL if None
-            c = normalize_log(model.coding_value, CV_REF)
+            v = normalize_log(model.value_score, VS_REF)
             s = normalize_log(model.output_speed_tps, SP_REF)
-            composite = W_VALUE * v + W_CODING * c + W_SPEED * s
+            composite = W_VALUE * v + W_SPEED * s
             model.composite_deal_score = round(composite, 4)
 
         # Arena composite: require >=1 arena quality signal
@@ -193,10 +190,7 @@ def _frontier_price(m: MergedModel) -> float | None:
 
 
 def _arena_quality(m: MergedModel) -> float | None:
-    """Arena view quality: coding_index first (never present today), then
-    arena_elo, then arena_coding_elo."""
-    if m.coding_index is not None:
-        return m.coding_index
+    """Arena view quality: arena_elo, then arena_coding_elo."""
     if m.arena_elo is not None:
         return m.arena_elo
     return m.arena_coding_elo

@@ -244,7 +244,7 @@
       <h2 class="text-xl font-semibold text-gray-100 mb-3">Methodology</h2>
       <p><strong class="text-gray-300">Best Deal</strong> = the knee of the price-vs-intelligence Pareto frontier (nothing cheaper is smarter). Ranked by intelligence gained per 10x of spend, so a cheap-but-weak model can no longer win on the ratio's tail. The Arena view uses the same frontier on Arena quality (arena_coding_elo).</p>
       <p><strong class="text-gray-300">Value Score</strong> = Intelligence Index / Blended Price. Higher = more intelligence per dollar (shown in the table; no longer selects the Best Deal).</p>
-      <p><strong class="text-gray-300">Deal Score</strong> = weighted composite (50% value, 30% coding, 20% speed), each leg log-normalised against fixed reference ranges so scores are comparable across days; value uses a $0.05/1M price floor; models below 95% uptime are excluded from top deals. Used for the table sort and frontier tiebreaks.</p>
+      <p><strong class="text-gray-300">Deal Score</strong> = weighted composite of value and speed (5:2; Artificial Analysis no longer publishes a per-model Coding Index, so there is no coding leg), each leg log-normalised against fixed reference ranges so scores are comparable across days; value uses a $0.05/1M price floor; models below 95% uptime are excluded from top deals. Used for the table sort and frontier tiebreaks.</p>
       <p><strong class="text-gray-300">Blended Price</strong> uses Artificial Analysis's 7:2:1 cache/input/output ratio where available; falls back to 2:1 input/output.</p>
       <p><strong class="text-gray-300">Trends</strong> plot raw intelligence and effective blended price over time — never the day-relative deal score, which is not comparable across days. "≥T intelligence" bands are cumulative (all models at or above T).</p>
       <p id="methodology-footer">Data sourced from <a href="https://artificialanalysis.ai/leaderboards/models" class="text-indigo-400 hover:underline" target="_blank" rel="noopener">artificialanalysis.ai</a>. Analysis by <a href="https://deepseek.com" class="text-indigo-400 hover:underline" target="_blank" rel="noopener">DeepSeek</a>.</p>
@@ -610,11 +610,10 @@
     }
 
     // ── Pareto frontier helpers (spec 01) ────────────────────────────────
-    // Quality axis per view: intelligence for AA; Arena quality (coding_index
-    // first — never present today — then arena_elo, then arena_coding_elo).
+    // Quality axis per view: intelligence for AA; Arena quality (arena_elo,
+    // then arena_coding_elo).
     function viewQuality(m, view) {
       if (view === 'arena') {
-        if (m.coding_index != null) return m.coding_index;
         if (m.arena_elo != null) return m.arena_elo;
         return m.arena_coding_elo;
       }

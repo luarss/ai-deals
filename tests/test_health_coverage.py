@@ -107,12 +107,10 @@ def test_published_archive_with_broken_aa_scraper_fails_the_gate(monkeypatch):
     coverage = {item.field: item for item in report.field_coverage}
     assert coverage["price_blended"].populated == 0
     assert coverage["output_speed_tps"].populated == 0
-    assert coverage["coding_index"].populated == 0
     assert coverage["price_blended"].population == 210
     assert {
         "coverage:price_blended",
         "coverage:output_speed_tps",
-        "coverage:coding_index",
     } <= _coverage_failures(report)
 
     monkeypatch.delenv("AI_DEALS_SKIP_HEALTH_GATE", raising=False)

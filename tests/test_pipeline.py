@@ -158,7 +158,7 @@ def test_compact_archive_data_is_idempotent():
     assert once["changelog"] == {"data_quality": None}
 
 
-DEAD_FIELDS_ON_PINNED_ARCHIVE = ("price_blended", "coding_index")
+DEAD_FIELDS_ON_PINNED_ARCHIVE = ("price_blended",)
 
 
 @pytest.fixture

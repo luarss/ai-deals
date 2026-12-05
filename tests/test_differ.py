@@ -15,6 +15,7 @@ from src import writer
 from src.differ import compute_changelog, load_previous_archive
 from src.insights import build_user_prompt
 from src.models import ArchivePayload, ChangeEvent, Changelog, MergedModel
+from src.scorer import SCORING_VERSION
 from tests.conftest import REPO_ROOT, reconstruct_models
 
 
@@ -26,7 +27,7 @@ def mm(model_id: str, name: str | None = None, **fields) -> MergedModel:
     return MergedModel(model_id=model_id, name=name or model_id, **fields)
 
 
-def prev_archive(models: list[dict], date: str = "2026-07-23", scoring_version: int = 2) -> dict:
+def prev_archive(models: list[dict], date: str = "2026-07-23", scoring_version: int = SCORING_VERSION) -> dict:
     """Build a previous-archive dict (as read from disk)."""
     return {"date": date, "scoring_version": scoring_version, "models": models}
 
@@ -234,8 +235,8 @@ def test_scoring_version_guard_suppresses_score_events():
     assert cl.rank_changes == [] and cl.frontier_changes == []
 
     # matching versions → events fire.
-    prev_v2 = prev_archive(prev_rows, scoring_version=2)
-    cl2 = compute_changelog(today, prev_v2)
+    prev_current = prev_archive(prev_rows, scoring_version=SCORING_VERSION)
+    cl2 = compute_changelog(today, prev_current)
     assert cl2.scoring_changed is False
     assert any(e.model_id == "a" and e.entered_top for e in cl2.rank_changes)
     assert any(e.model_id == "a" and e.direction == "entered" for e in cl2.frontier_changes)

@@ -11,78 +11,66 @@ from src.scraper import (
 )
 
 LINK_MODELS = [
-    {"slug": "claude-opus-5-5", "name": "Claude Opus 5.5 (Max, Default Fallback)", "releaseSlug": "claude-opus-5-5"},
-]
-
-LEADERBOARD_MODELS = [
-    {
-        "slug": "glm-4-5v",
-        "name": "GLM-4.5V (Non-reasoning)",
-        "shortName": "GLM-4.5V (non-reasoning)",
-        "deprecated": True,
-        "isReasoning": False,
-        "modelCreatorName": "Z AI",
-        "contextWindowTokens": 64000,
-        "intelligenceIndex": 6.69669796944385,
-        "intelligenceIndexIsEstimated": True,
-        "price1mInputTokens": 0.6,
-        "price1mOutputTokens": 1.8,
-        "cacheHitPrice": 0.11,
-        "cacheWritePrice": None,
-        "medianOutputTokensPerSecond": 48.5941317995809,
-        "medianTimeToFirstTokenSeconds": 2.76024521400001,
-    },
     {
         "slug": "claude-opus-5-5",
         "name": "Claude Opus 5.5 (Max, Default Fallback)",
-        "shortName": "Claude Opus 5.5 (max with fallback)",
+        "intelligenceIndex": 57.6,
+        "medianOutputTokensPerSecond": 95.0,
+    },
+]
+
+def _variant(release_slug, release_name, suffix, short_name, **fields):
+    entry = {
+        "id": f"{release_slug}-{suffix}",
+        "release": {"slug": release_slug, "name": release_name},
+        "name": f"{release_name} ({suffix})" if suffix else release_name,
+        "shortName": short_name,
+        "suffix": suffix,
         "deprecated": False,
         "isReasoning": True,
         "modelCreatorName": "Anthropic",
         "contextWindowTokens": 1000000,
-        "intelligenceIndex": 57.6223698102963,
-        "intelligenceIndexIsEstimated": False,
-        "intelligenceIndexCostPerTask": 5.982012019521066,
-        "price1mInputTokens": 4,
-        "price1mOutputTokens": 20,
-        "cacheHitPrice": 0.2,
-        "cacheWritePrice": 5,
-        "medianOutputTokensPerSecond": 95.0289927001059,
-        "medianTimeToFirstTokenSeconds": 673.647297053,
-    },
-    {
-        "slug": "gpt-6-luna",
-        "name": "GPT-6 Luna (Max)",
-        "shortName": "GPT-6 Luna (max)",
-        "deprecated": False,
-        "isReasoning": True,
-        "modelCreatorName": "OpenAI",
-        "contextWindowTokens": 1048576,
-        "intelligenceIndex": 38.1245186869738,
-        "intelligenceIndexIsEstimated": False,
-        "intelligenceIndexCostPerTask": 0.06782295669812205,
-        "price1mInputTokens": 0.1,
-        "price1mOutputTokens": 0.5,
-        "cacheHitPrice": None,
-        "cacheWritePrice": 0.125,
-        "medianOutputTokensPerSecond": 135.046084233276,
-        "medianTimeToFirstTokenSeconds": 113.292133609,
-    },
-    {
-        "slug": "jt-35b-flash",
-        "name": "JT-35B-Flash",
-        "shortName": "JT-35B-Flash",
-        "deprecated": False,
-        "isReasoning": False,
-        "modelCreatorName": "China Mobile",
-        "contextWindowTokens": 256000,
-        "intelligenceIndex": 18.6626376411117,
-        "intelligenceIndexIsEstimated": True,
+        "intelligenceIndex": None,
+        "scores": {"terminalbench-hard": 0.5},
         "price1mInputTokens": None,
         "price1mOutputTokens": None,
         "cacheHitPrice": None,
         "cacheWritePrice": None,
-    },
+    }
+    entry.update(fields)
+    return entry
+
+
+LEADERBOARD_MODELS = [
+    _variant(
+        "glm-4-5v", "GLM-4.5V", "Non-reasoning", "GLM-4.5V (non-reasoning)",
+        deprecated=True, modelCreatorName="Z AI", contextWindowTokens=64000,
+        intelligenceIndex=6.69669796944385, price1mInputTokens=0.6, price1mOutputTokens=1.8,
+        cacheHitPrice=0.11, outputSpeed=48.5941317995809,
+    ),
+    _variant(
+        "claude-opus-5-5", "Claude Opus 5.5", "Low, Default Fallback", "Claude Opus 5.5 (low)",
+        intelligenceIndex=30.1, price1mInputTokens=4, price1mOutputTokens=20, cacheHitPrice=0.2,
+        cacheWritePrice=5, outputSpeed=101.2,
+    ),
+    _variant(
+        "claude-opus-5-5", "Claude Opus 5.5", "Max, Default Fallback", "Claude Opus 5.5 (max)",
+        intelligenceIndex=57.6223698102963, price1mInputTokens=4, price1mOutputTokens=20,
+        cacheHitPrice=0.2, cacheWritePrice=5, outputSpeed=95.0289927001059,
+    ),
+    _variant(
+        "gpt-6-luna", "GPT-6 Luna", "Max", "GPT-6 Luna (max)",
+        modelCreatorName="OpenAI", contextWindowTokens=1048576, intelligenceIndex=38.1245186869738,
+        price1mInputTokens=0.1, price1mOutputTokens=0.5, cacheWritePrice=0.125,
+        outputSpeed=135.046084233276,
+    ),
+    _variant(
+        "jt-35b-flash", "JT-35B-Flash", None, "JT-35B-Flash",
+        isReasoning=False, modelCreatorName="China Mobile", contextWindowTokens=256000,
+        intelligenceIndex=18.6626376411117,
+    ),
+    _variant("qwen3-5-2b", "Qwen3.5 2B", "Non-reasoning", "Qwen3.5 2B (non-reasoning)", modelCreatorName="Alibaba"),
+    _variant("qwen3-5-2b", "Qwen3.5 2B", "Reasoning", "Qwen3.5 2B", modelCreatorName="Alibaba"),
 ]
 
 TABLE_HTML = """
@@ -134,7 +122,7 @@ def _leaderboard_html(models: list[dict], table_html: str = TABLE_HTML) -> str:
     link_line = "1d:" + _compact_json(["$", "$L1e", None, {"models": LINK_MODELS}]) + "\n"
     data_line = (
         "34:"
-        + _compact_json(["$", "div", None, {"className": "container", "children": [["$", "$L35", None, {"models": models}]]}])
+        + _compact_json(["$", "div", None, {"className": "container", "children": [["$", "$L35", None, {"initialModels": models}]]}])
         + "\n"
     )
     split_at = len(data_line) // 2
@@ -156,7 +144,7 @@ def test_embedded_models_parse_prices_intelligence_speed_and_context():
     records = _by_id(extract_embedded_models(_leaderboard_html(LEADERBOARD_MODELS), "leaderboard"))
 
     opus = records["claude-opus-5-5"]
-    assert opus.name == "Claude Opus 5.5 (max with fallback)"
+    assert opus.name == "Claude Opus 5.5 (max)"
     assert opus.creator == "Anthropic"
     assert opus.intelligence_score == 57.6
     assert opus.price_input == 4.0
@@ -171,6 +159,7 @@ def test_embedded_models_blend_uses_input_rate_when_no_cache_price():
     luna = _by_id(extract_embedded_models(_leaderboard_html(LEADERBOARD_MODELS), "leaderboard"))["gpt-6-luna"]
 
     assert luna.price_blended == pytest.approx((9 * 0.1 + 0.5) / 10)
+    assert luna.output_speed_tps == 135.0
     assert luna.context_window_k == 1049
 
 
@@ -188,7 +177,38 @@ def test_embedded_models_keep_unpriced_models_with_null_fields():
 def test_embedded_models_skip_deprecated_and_link_only_arrays():
     records = extract_embedded_models(_leaderboard_html(LEADERBOARD_MODELS), "leaderboard")
 
-    assert [record.model_id for record in records] == ["claude-opus-5-5", "gpt-6-luna", "jt-35b-flash"]
+    assert "glm-4-5v" not in {record.model_id for record in records}
+    assert len(records) == len(LEADERBOARD_MODELS) - 1
+
+
+def test_embedded_models_give_each_effort_variant_a_unique_id():
+    records = extract_embedded_models(_leaderboard_html(LEADERBOARD_MODELS), "leaderboard")
+
+    assert [record.model_id for record in records] == [
+        "claude-opus-5-5-low",
+        "claude-opus-5-5",
+        "gpt-6-luna",
+        "jt-35b-flash",
+        "qwen3-5-2b",
+        "qwen3-5-2b-reasoning",
+    ]
+    assert _by_id(records)["claude-opus-5-5-low"].intelligence_score == 30.1
+
+
+def test_embedded_models_primary_variant_matches_the_table_row():
+    records = _by_id(extract_embedded_models(_leaderboard_html(LEADERBOARD_MODELS), "leaderboard"))
+    table = _by_id(extract_table(TABLE_HTML, "leaderboard"))
+
+    for model_id, row in table.items():
+        assert records[model_id].intelligence_score == pytest.approx(row.intelligence_score, abs=0.5)
+
+
+def test_embedded_models_ignore_the_retired_models_array():
+    retired = [{"slug": "claude-opus-5-5", "name": "Claude Opus 5.5", "intelligenceIndex": 57.6, "medianOutputTokensPerSecond": 95.0}]
+    line = "34:" + _compact_json(["$", "$L35", None, {"models": retired}]) + "\n"
+    html = "<html><body>" + _push_script(line) + "</body></html>"
+
+    assert extract_embedded_models(html, "leaderboard") == []
 
 
 def test_embedded_models_empty_without_flight_payload():
@@ -222,7 +242,14 @@ def test_scrape_page_prefers_embedded_payload(monkeypatch):
 
     records = _by_id(scrape_page("leaderboard", "https://example.test"))
 
-    assert set(records) == {"claude-opus-5-5", "gpt-6-luna", "jt-35b-flash"}
+    assert set(records) == {
+        "claude-opus-5-5",
+        "claude-opus-5-5-low",
+        "gpt-6-luna",
+        "jt-35b-flash",
+        "qwen3-5-2b",
+        "qwen3-5-2b-reasoning",
+    }
     assert records["claude-opus-5-5"].price_blended == pytest.approx(2.94)
 
 

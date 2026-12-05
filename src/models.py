@@ -120,7 +120,7 @@ class Changelog(BaseModel):
 class ArchivePayload(BaseModel):
     """Top-level wrapper for JSON archive serialization."""
 
-    scoring_version: int = 2
+    scoring_version: int = 3
     date: str
     generated_at: str
     insights: str
@@ -147,7 +147,6 @@ class MergedModel(RawModelRecord):
     """Post-deduplication fully merged record with computed value metrics."""
 
     value_score: Optional[float] = None  # intelligence / blended_price
-    coding_value: Optional[float] = None  # coding_index / blended_price
     composite_deal_score: Optional[float] = None  # normalised weighted composite (AA view)
     arena_value: Optional[float] = None  # arena_elo / effective_price
     arena_coding_value: Optional[float] = None  # arena_coding_elo / effective_price
@@ -171,8 +170,6 @@ class MergedModel(RawModelRecord):
         if blended and blended > 0:
             if self.intelligence_score is not None:
                 self.value_score = round(self.intelligence_score / blended, 4)
-            if self.coding_index is not None:
-                self.coding_value = round(self.coding_index / blended, 4)
         return self
 
     @model_validator(mode="after")

@@ -81,7 +81,6 @@ def test_cross_day_comparability():
         # same raw inputs -> same composite (compare the value/coding/speed triple)
         if (
             mn.value_score == mo.value_score
-            and mn.coding_value == mo.coding_value
             and mn.output_speed_tps == mo.output_speed_tps
         ):
             assert mn.composite_deal_score == mo.composite_deal_score, name

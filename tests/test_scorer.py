@@ -10,7 +10,6 @@ from src.scorer import (
     SCORING_VERSION,
     SP_REF,
     VS_REF,
-    W_CODING,
     W_SPEED,
     W_VALUE,
     _size_tier,
@@ -121,28 +120,58 @@ def test_price_floor_does_not_touch_raw_price():
 
 def test_neutral_imputation_missing_legs():
     m = _model("ValueOnly", value_score=180.0)
-    m.value_score = 180.0  # coding_value and speed remain None
+    m.value_score = 180.0
     rank_models([m])
     v = normalize_log(180.0, VS_REF)
-    expected = round(W_VALUE * v + W_CODING * NEUTRAL + W_SPEED * NEUTRAL, 4)
+    expected = round(W_VALUE * v + W_SPEED * NEUTRAL, 4)
     assert m.composite_deal_score == expected
 
 
-def test_missing_coding_not_boosted_above_neutral_reporter():
-    """A coding-missing model must not outscore an identical model that reports
-    coding at exactly the neutral point."""
-    missing = _model("Missing", value_score=180.0)
-    missing.value_score = 180.0  # coding None
-    # neutral-point coding: value that normalizes to 0.5 -> 10**((0.5*(log500-log5))+log5)
-    import math
+def test_composite_weights_sum_to_one():
+    assert W_VALUE + W_SPEED == pytest.approx(1.0)
 
-    neutral_cv = 10 ** (0.5 * (math.log10(500) - math.log10(5)) + math.log10(5))
-    reporter = _model("Reporter", value_score=180.0)
-    reporter.value_score = 180.0
-    reporter.coding_value = neutral_cv
-    rank_models([missing, reporter])
-    assert missing.composite_deal_score == pytest.approx(
-        reporter.composite_deal_score, abs=0.001
+
+def test_coding_index_is_not_scored():
+    without_coding = _model("Plain", intelligence_score=40.0, price_blended=1.0, output_speed_tps=100.0)
+    with_coding = _model(
+        "Coder", intelligence_score=40.0, price_blended=1.0, output_speed_tps=100.0, coding_index=60.0
+    )
+    rank_models([without_coding, with_coding])
+
+    assert with_coding.composite_deal_score == without_coding.composite_deal_score
+    assert not hasattr(with_coding, "coding_value")
+
+
+def test_coding_index_alone_does_not_earn_a_composite():
+    coder = _model("CodingOnly", coding_index=60.0, price_blended=1.0)
+    rank_models([coder])
+
+    assert coder.composite_deal_score is None
+
+
+def test_coding_index_is_not_an_arena_quality_axis():
+    from src.scorer import _arena_quality
+
+    coder = _model("Coder", coding_index=60.0, arena_coding_elo=1300.0, price_blended=1.0)
+
+    assert _arena_quality(coder) == 1300.0
+
+
+def test_dropping_the_dead_coding_leg_keeps_composite_order():
+    legacy_value_weight, legacy_coding_weight, legacy_speed_weight = 0.50, 0.30, 0.20
+    models = [
+        _model(f"M{index}", intelligence_score=10.0 + 7 * index, price_blended=0.3 + index, output_speed_tps=40.0 * (index % 4 + 1))
+        for index in range(12)
+    ]
+    rank_models(models)
+
+    def legacy(model):
+        v = normalize_log(model.value_score, VS_REF)
+        s = normalize_log(model.output_speed_tps, SP_REF)
+        return legacy_value_weight * v + legacy_coding_weight * NEUTRAL + legacy_speed_weight * s
+
+    assert sorted(models, key=legacy, reverse=True) == sorted(
+        models, key=lambda model: model.composite_deal_score, reverse=True
     )
 
 
@@ -211,5 +240,5 @@ def test_is_deal_candidate_requires_score_and_uptime():
     assert is_deal_candidate(down, "aa") is False
 
 
-def test_scoring_version_is_two():
-    assert SCORING_VERSION == 2
+def test_scoring_version_is_three():
+    assert SCORING_VERSION == 3
