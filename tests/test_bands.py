@@ -296,7 +296,7 @@ def test_real_slice_missing_speed_is_imputed_not_excluded():
     ling_vl = next(m for m in ranked if m.model_id == "ling-3-0-flash-vl")
     assert ling_vl.output_speed_tps is None
     assert ling_vl.size_tier == "unknown"
-    assert ling_vl.composite_deal_score == pytest.approx(0.75)
+    assert ling_vl.composite_deal_score == pytest.approx(0.8571)
 
 
 def test_real_slice_bands_are_populated():

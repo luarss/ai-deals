@@ -2,10 +2,11 @@
 
 The site is a Next.js App Router app. The leaderboard page streams its full
 model dataset inside React Server Component flight chunks
-(``self.__next_f.push([1, "..."])`` scripts). That payload carries raw
-per-model fields (``intelligenceIndex``, ``price1mInputTokens``,
-``price1mOutputTokens``, ``cacheHitPrice``, ``medianOutputTokensPerSecond``,
-``contextWindowTokens`` ...) and is the primary source.
+(``self.__next_f.push([1, "..."])`` scripts). Its ``initialModels`` array
+carries raw per-model fields (``release.slug``, ``suffix``,
+``intelligenceIndex``, ``price1mInputTokens``, ``price1mOutputTokens``,
+``cacheHitPrice``, ``outputSpeed``, ``contextWindowTokens`` ...) and is the
+primary source.
 
 The server-rendered <table> is kept as a fallback. Its current columns are:
   Model | Context Window | Creator | Artificial Analysis Intelligence Index |
@@ -335,8 +336,8 @@ def extract_faq_jsonld(html: str, page_key: str) -> list[RawModelRecord]:
 # ---------------------------------------------------------------------------
 
 FLIGHT_PUSH_PATTERN = re.compile(r"^\s*self\.__next_f\.push\((.*)\)\s*;?\s*$", re.S)
-MODELS_ARRAY_PATTERN = re.compile(r'"models"\s*:\s*\[')
-MODEL_DATA_KEYS = ("intelligenceIndex", "price1mInputTokens", "medianOutputTokensPerSecond")
+MODELS_ARRAY_PATTERN = re.compile(r'"initialModels"\s*:\s*\[')
+MODEL_DATA_KEYS = ("intelligenceIndex", "price1mInputTokens", "outputSpeed")
 
 
 def _flight_payload(html: str) -> str:
@@ -356,12 +357,24 @@ def _flight_payload(html: str) -> str:
     return "".join(parts)
 
 
+def _release_slug(entry: dict) -> Optional[str]:
+    release = entry.get("release")
+    if not isinstance(release, dict):
+        return None
+    slug = release.get("slug")
+    return slug if isinstance(slug, str) and slug else None
+
+
 def _is_model_data(entry: object) -> bool:
-    return isinstance(entry, dict) and "slug" in entry and any(key in entry for key in MODEL_DATA_KEYS)
+    return (
+        isinstance(entry, dict)
+        and _release_slug(entry) is not None
+        and any(key in entry for key in MODEL_DATA_KEYS)
+    )
 
 
 def _find_model_dataset(payload: str) -> list[dict]:
-    """Return the largest embedded ``"models": [...]`` array of model data objects."""
+    """Return the largest embedded ``"initialModels": [...]`` array of model data objects."""
     decoder = json.JSONDecoder()
     best: list[dict] = []
     for match in MODELS_ARRAY_PATTERN.finditer(payload):
@@ -408,23 +421,63 @@ def _context_window_k(tokens: object) -> Optional[int]:
     return round(token_count / 1000)
 
 
-def _record_from_model_data(entry: dict, page_key: str) -> Optional[RawModelRecord]:
-    slug = entry.get("slug")
+def _slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def _primary_variant(variants: list[dict]) -> dict:
+    return max(
+        variants,
+        key=lambda variant: _optional_float(variant.get("intelligenceIndex")) or float("-inf"),
+    )
+
+
+def _variant_id_candidates(release_slug: str, variant: dict) -> list[str]:
+    suffix = variant.get("suffix") or ""
+    effort = suffix.split(",")[0]
+    candidates = [f"{release_slug}-{_slugify(part)}" for part in (effort, suffix) if _slugify(part)]
+    return list(dict.fromkeys(candidates))
+
+
+def _assign_model_ids(entries: list[dict]) -> list[tuple[str, dict]]:
+    variants_by_release: dict[str, list[dict]] = {}
+    for entry in entries:
+        variants_by_release.setdefault(_release_slug(entry), []).append(entry)
+    primaries = {id(_primary_variant(variants)) for variants in variants_by_release.values()}
+
+    taken: set[str] = set()
+    assigned: list[tuple[str, dict]] = []
+    for entry in entries:
+        release_slug = _release_slug(entry)
+        if id(entry) in primaries:
+            candidates = [release_slug]
+        else:
+            candidates = _variant_id_candidates(release_slug, entry)
+        model_id = next((candidate for candidate in candidates if candidate not in taken), None)
+        if model_id is None:
+            log.warning("No unique id for %s (%s); skipping", entry.get("name"), release_slug)
+            continue
+        taken.add(model_id)
+        assigned.append((model_id, entry))
+    return assigned
+
+
+def _record_from_model_data(model_id: str, entry: dict, page_key: str) -> Optional[RawModelRecord]:
     name = entry.get("shortName") or entry.get("name")
-    if not slug or not name:
+    if not name:
         return None
     price_input = _optional_float(entry.get("price1mInputTokens"))
     price_output = _optional_float(entry.get("price1mOutputTokens"))
     cache_hit_price = _optional_float(entry.get("cacheHitPrice"))
     return RawModelRecord(
-        model_id=slug,
+        model_id=model_id,
         name=name.strip(),
         creator=entry.get("modelCreatorName"),
         intelligence_score=_rounded(entry.get("intelligenceIndex"), 1),
         price_input=price_input,
         price_output=price_output,
         price_blended=blended_price(price_input, price_output, cache_hit_price),
-        output_speed_tps=_rounded(entry.get("medianOutputTokensPerSecond"), 1),
+        output_speed_tps=_rounded(entry.get("outputSpeed"), 1),
         context_window_k=_context_window_k(entry.get("contextWindowTokens")),
         source_pages=[page_key],
     )
@@ -436,16 +489,12 @@ def extract_embedded_models(html: str, page_key: str) -> list[RawModelRecord]:
     Deprecated models are dropped, matching the rows the leaderboard table shows.
     """
     dataset = _find_model_dataset(_flight_payload(html))
+    live_entries = [entry for entry in dataset if not entry.get("deprecated")]
     records: list[RawModelRecord] = []
-    seen_slugs: set[str] = set()
-    for entry in dataset:
-        if entry.get("deprecated") or entry.get("slug") in seen_slugs:
-            continue
-        record = _record_from_model_data(entry, page_key)
-        if record is None:
-            continue
-        seen_slugs.add(record.model_id)
-        records.append(record)
+    for model_id, entry in _assign_model_ids(live_entries):
+        record = _record_from_model_data(model_id, entry, page_key)
+        if record is not None:
+            records.append(record)
     return records
 
 

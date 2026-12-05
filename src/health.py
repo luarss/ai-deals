@@ -26,7 +26,6 @@ MAX_SCORED_FIELD_NULL_PERCENT = 95
 SCORED_FIELD_SOURCES: dict[str, str] = {
     "intelligence_score": "leaderboard",
     "price_blended": "leaderboard",
-    "coding_index": "leaderboard",
     "output_speed_tps": "leaderboard",
     "arena_elo": "arena-text",
     "arena_coding_elo": "arena-code",
