@@ -13,7 +13,7 @@ from src.bands import compute_bands, compute_cheapest_above
 from src.differ import compute_changelog, load_previous_archive
 from src.freebie_fetcher import update_freebies
 from src.health import apply_to_changelog, build_health_report, enforce, log_report
-from src.insights import FALLBACK, generate_insights
+from src.insights import generate_insights
 from src.merger import merge_records
 from src.openrouter_fetcher import fetch_all_openrouter
 from src.renderer import render_app_shell
@@ -118,13 +118,10 @@ def main() -> None:
         for b in bands
         if b.leader_id and b.leader_id in id_to_model
     ]
-    api_key = os.environ.get("DEEPSEEK_API_KEY", "")
-    if api_key:
-        log.info("Step 6/6: Generating AI insights via DeepSeek")
-        insights = generate_insights(insight_seed or top_models[:10], changelog, api_key)
-    else:
-        log.warning("Step 6/6: DEEPSEEK_API_KEY not set — skipping AI insights")
-        insights = FALLBACK
+    log.info("Step 6/6: Generating AI insights (DeepSeek, then free-tier fallbacks)")
+    insights = generate_insights(
+        insight_seed or top_models[:10], changelog, os.environ.get("DEEPSEEK_API_KEY", "")
+    )
 
     health_report = build_health_report(
         aa_count=len(aa_records),

@@ -1,10 +1,10 @@
-"""Generate an AI-written daily market brief via the DeepSeek API (OpenAI-compatible).
+"""Generate an AI-written daily market brief via DeepSeek, falling back to free-tier LLMs.
 
 Spec 03 rewired this from "restate the leaderboard" to "summarize the diff":
 the model is handed the structured :class:`~src.models.Changelog` plus the current
 top value models for context, and writes a short brief that leads with the biggest
 change. On an empty changelog it says the market was quiet rather than inventing news.
-The DEEPSEEK_API_KEY-absent / error path still returns FALLBACK so the page renders.
+When no provider key is set, or every provider fails, it returns FALLBACK so the page renders.
 """
 
 from __future__ import annotations
@@ -13,6 +13,8 @@ import logging
 import re
 from datetime import date
 from typing import Optional
+
+from tollfree import build_chain, chat
 
 from src.models import Changelog, MergedModel
 
@@ -162,8 +164,11 @@ def build_user_prompt(
 
 
 MODEL = "deepseek-v4-flash"
-BASE_URL = "https://api.deepseek.com/v1"
 MAX_TOKENS = 4000
+TEMPERATURE = 0.4
+DEEPSEEK_MAX_RETRIES = 2
+REQUEST_TIMEOUT_SECONDS = 600
+FREE_FALLBACK_PROVIDERS = ("groq", "google", "openrouter", "cerebras", "mistral")
 SENTENCE_END = re.compile(r"[.!?][\"'\u2019\u201d)]?(?=\s)")
 THINK_BLOCK = re.compile(r"<think>.*?(?:</think>|$)", re.DOTALL)
 
@@ -193,58 +198,69 @@ def extract_brief(response) -> str:
     return text
 
 
-def _log_response(response) -> None:
-    choice = response.choices[0]
-    usage = getattr(response, "usage", None)
-    reasoning = getattr(choice.message, "reasoning_content", None) or ""
+def _log_result(result) -> None:
+    choice = result.response.choices[0]
+    reasoning = result.reasoning_content or ""
     log.info(
-        "DeepSeek response: model=%s finish_reason=%s usage=%s "
+        "LLM response: provider=%s model=%s finish_reason=%s usage=%s "
         "content_chars=%d reasoning_chars=%d",
-        getattr(response, "model", None),
-        getattr(choice, "finish_reason", None),
-        usage,
+        result.provider,
+        result.model,
+        result.finish_reason,
+        result.usage,
         len(choice.message.content or ""),
         len(reasoning),
     )
 
 
+def insight_chain(api_key: str):
+    deepseek = {
+        "name": "deepseek",
+        "model": MODEL,
+        "api_key": api_key,
+        "max_retries": DEEPSEEK_MAX_RETRIES,
+        "timeout": REQUEST_TIMEOUT_SECONDS,
+    }
+    return build_chain([deepseek, *FREE_FALLBACK_PROVIDERS])
+
+
 def generate_insights(
     top_models: list[MergedModel], changelog: Optional[Changelog], api_key: str
 ) -> str:
-    """Call DeepSeek and return a prose daily brief summarizing the changelog.
+    """Ask DeepSeek (then free-tier fallbacks) for a prose brief summarizing the changelog.
 
-    Never returns an empty string: any error, empty reply, or reply with no
-    complete sentence yields FALLBACK so the page always renders something.
+    Never returns an empty string: no provider key, any error, an empty reply, or a
+    reply with no complete sentence yields FALLBACK so the page always renders something.
     """
-    try:
-        from openai import OpenAI
-    except ImportError:
-        log.warning("openai package not installed; skipping insights")
+    chain = insight_chain(api_key)
+    if not chain:
+        log.warning("No LLM provider key set — skipping AI insights")
         return FALLBACK
 
     user_prompt = build_user_prompt(top_models, changelog, date.today().isoformat())
 
     try:
-        client = OpenAI(api_key=api_key, base_url=BASE_URL)
-        response = client.chat.completions.create(
-            model=MODEL,
+        result = chat(
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_prompt},
             ],
+            providers=chain,
+            return_result=True,
             max_tokens=MAX_TOKENS,
-            temperature=0.4,
+            temperature=TEMPERATURE,
         )
-        _log_response(response)
-        brief = extract_brief(response)
+        _log_result(result)
+        brief = extract_brief(result.response)
     except Exception as exc:
-        log.warning("DeepSeek API error (%s): %s", type(exc).__name__, exc)
+        log.warning("LLM error (%s): %s", type(exc).__name__, exc)
         return FALLBACK
 
     if not brief:
         log.warning(
-            "DeepSeek returned no usable brief (finish_reason=%s); using fallback",
-            getattr(response.choices[0], "finish_reason", None),
+            "%s returned no usable brief (finish_reason=%s); using fallback",
+            result.provider,
+            result.finish_reason,
         )
         return FALLBACK
     return brief

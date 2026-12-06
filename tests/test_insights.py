@@ -1,10 +1,16 @@
 from __future__ import annotations
 
-import sys
-import types
 from types import SimpleNamespace
 
+import openai
 import pytest
+from openai.types.chat import ChatCompletion
+
+try:
+    import httpx2 as httpx
+except ImportError:
+    import httpx
+from tollfree import resolve_provider
 
 from src import insights
 from src.insights import FALLBACK, extract_brief, generate_insights
@@ -12,10 +18,19 @@ from src.models import Changelog
 
 
 def make_response(content, finish_reason="stop", reasoning_content=None):
-    message = SimpleNamespace(content=content, reasoning_content=reasoning_content)
-    choice = SimpleNamespace(message=message, finish_reason=finish_reason)
-    usage = SimpleNamespace(prompt_tokens=900, completion_tokens=500, total_tokens=1400)
-    return SimpleNamespace(choices=[choice], usage=usage, model="deepseek-v4-flash")
+    message = {"role": "assistant", "content": content}
+    if reasoning_content is not None:
+        message["reasoning_content"] = reasoning_content
+    return ChatCompletion.model_validate(
+        {
+            "id": "cmpl",
+            "object": "chat.completion",
+            "created": 0,
+            "model": "deepseek-v4-flash",
+            "choices": [{"index": 0, "message": message, "finish_reason": finish_reason}],
+            "usage": {"prompt_tokens": 900, "completion_tokens": 500, "total_tokens": 1400},
+        }
+    )
 
 
 class FakeCompletions:
@@ -30,19 +45,32 @@ class FakeCompletions:
         return self.outcome
 
 
+def connection_error():
+    request = httpx.Request("POST", "https://api.deepseek.com/v1/chat/completions")
+    return openai.APIConnectionError(message="boom", request=request)
+
+
+def fake_provider(name, outcome):
+    completions = FakeCompletions(outcome)
+    client = SimpleNamespace(chat=SimpleNamespace(completions=completions))
+    spec = {"name": name, "model": f"{name}-model", "api_key": "k", "client": client}
+    return resolve_provider(spec, env={}), completions
+
+
 @pytest.fixture
-def fake_openai(monkeypatch):
-    def install(outcome):
-        completions = FakeCompletions(outcome)
-
-        class FakeOpenAI:
-            def __init__(self, api_key, base_url):
-                self.chat = SimpleNamespace(completions=completions)
-
-        module = types.ModuleType("openai")
-        module.OpenAI = FakeOpenAI
-        monkeypatch.setitem(sys.modules, "openai", module)
+def fake_chain(monkeypatch):
+    def install(*outcomes_by_name):
+        providers, completions = zip(*(fake_provider(name, outcome) for name, outcome in outcomes_by_name))
+        monkeypatch.setattr(insights, "insight_chain", lambda api_key: list(providers))
         return completions
+
+    return install
+
+
+@pytest.fixture
+def fake_openai(fake_chain):
+    def install(outcome):
+        return fake_chain(("deepseek", outcome))[0]
 
     return install
 
@@ -55,7 +83,8 @@ def test_returns_stripped_content_on_normal_reply(fake_openai):
     completions = fake_openai(make_response("  Prices fell today. Quiet otherwise.\n"))
     assert run() == "Prices fell today. Quiet otherwise."
     assert completions.calls[0]["max_tokens"] == insights.MAX_TOKENS
-    assert completions.calls[0]["model"] == insights.MODEL
+    assert completions.calls[0]["model"] == "deepseek-model"
+    assert completions.calls[0]["temperature"] == insights.TEMPERATURE
 
 
 def test_empty_content_with_length_finish_returns_fallback(fake_openai):
@@ -80,9 +109,29 @@ def test_api_exception_returns_fallback(fake_openai):
     assert run() == FALLBACK
 
 
-def test_missing_openai_package_returns_fallback(monkeypatch):
-    monkeypatch.setitem(sys.modules, "openai", None)
+def test_no_provider_keys_returns_fallback(monkeypatch):
+    monkeypatch.setattr(insights, "insight_chain", lambda api_key: [])
     assert run() == FALLBACK
+
+
+def test_falls_back_to_free_provider_when_deepseek_fails(fake_chain):
+    deepseek, groq = fake_chain(
+        ("deepseek", connection_error()),
+        ("groq", make_response("Quiet market today.")),
+    )
+    assert run() == "Quiet market today."
+    assert len(deepseek.calls) == 1
+    assert groq.calls[0]["max_tokens"] == insights.MAX_TOKENS
+
+
+def test_insight_chain_puts_deepseek_first_and_skips_missing_keys(monkeypatch):
+    for name in ("GROQ_API_KEY", "GEMINI_API_KEY", "OPENROUTER_API_KEY", "CEREBRAS_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("OPENROUTER_API_KEY", "o")
+    chain = insights.insight_chain("d")
+    assert [provider.name for provider in chain] == ["deepseek", "openrouter"]
+    assert chain[0].model == insights.MODEL
+    assert chain[0].max_retries == insights.DEEPSEEK_MAX_RETRIES
 
 
 def test_length_truncation_keeps_only_complete_sentences():
