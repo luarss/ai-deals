@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 06:33 UTC",
+ "generated_at": "2026-12-06 10:18 UTC",
  "source": "https://github.com/ZiChuanLan/freebie-radar",
  "items": [
   {
@@ -289,17 +289,6 @@
    "expires_at": null
   },
   {
-   "title": "【已空】佬们来搞 glm coding plan 一共 7 张",
-   "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/RZXFDRDOEP 2 个帖子 - 2 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3309156",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 79,
-   "published_at": "2026-12-05T17:21:10.000Z",
-   "expires_at": null
-  },
-  {
    "title": "免年龄认证注册muse",
    "summary": "1. https://shifter.io/cn/web-proxy打开网站 输入muse官网 https://muse.ai/ 地区选摩洛哥 2输入谷歌邮箱和名字生日（要成年） 这时候会看到图二 点击左上角的后退按钮 会进入到图四 点击join 3重新回到shifter 网址不变 地区选日本（如果后续弹认证就改美国或者新加坡） 输入邮箱后在图六界面点continue 4此时网页弹sorry 我们照旧点左上方的后退按钮 5此时恭喜你就成功免验证注册muse了 6然后点左下角俩条横线 点开设置（settings）先在通用（general）的右边栏语言（language ）选简体中文 然后再填写…",
    "url": "https://linux.do/t/topic/3307678",
@@ -355,6 +344,17 @@
    "expires_at": null
   },
   {
+   "title": "【已空】佬们来搞 glm coding plan 一共 7 张",
+   "summary": "我在用 GLM Coding Plan 大幅提升开发效率，赠你 7 天 AI 编程体验卡，支持最新 GLM-5.4，一起试试吧： https://bigmodel.cn/activity/trial-card/RZXFDRDOEP 2 个帖子 - 2 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3309156",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 78,
+   "published_at": "2026-12-05T17:21:10.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Free Qwen4 35B A3B endpoint for lowend community (24h temporary & ZDR)",
    "summary": "Hi folks, Back with pt. 2 of free LLM endpoints. My previous Inkling endpoint was relatively successful but a bit underutilized so hoping more folks can use this here haha. Details: Will be running for 24h (maybe up to 48h), it is on rented hardware so not free for me (free for you!). The model is…",
    "url": "https://lowendspirit.com/discussion/11760/free-qwen4-35b-a3b-endpoint-for-lowend-community-24h-temporary-zdr",
@@ -363,6 +363,17 @@
    "source": "rss-lowendspirit",
    "score": 78,
    "published_at": "2026-12-05T10:51:27.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "白嫖 AMD W7900D 48GB 显卡算力（ROCm 7.2）：注册直接领 150 小时，配合魔搭最高 525 小时，实测跑通 ComfyUI 音视频生成",
+   "summary": "最近把AMDAI开发者计划（RadeonCloud）撸了一遍，感觉比想象中香，分享给有大模型/画图/视频生成需求的佬友。一、能白嫖到什么显卡配置：[redacted]内存+预装ROCm7.2.4/PyTorch2.10持久化存储：带25GB持久化/workspace（",
+   "url": "https://www.nodeseek.com/post-1110565-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 77,
+   "published_at": "2026-12-06T08:50:59.000Z",
    "expires_at": null
   },
   {
@@ -399,6 +410,17 @@
    "expires_at": null
   },
   {
+   "title": "免费领取 1000 个 Fable 5.2 积分",
+   "summary": "🤖免费领取 1000 个 Fable 5.2 积分 以及众多其他神经网络 🤖🤖 访问：https://infinall.ai/ 注册即可 😳 无限制 + 可生成视频和照片 积分每月更新 如果你喜欢的话，别忘了投票哦！👍",
+   "url": "https://www.nodeloc.com/t/120976",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 76,
+   "published_at": "2026-12-06T08:02:23.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Cloady AI 网关免绑卡，每账号一小时最多免费 60 次",
    "summary": "Cloady的AI网关不用绑卡就能开始用，模型目录有ClaudeSonnet5.5和GPT-6.2Sol。API和网页聊天共用免费额度，每个账号过去一小时最多60次，单次预估不超过0.25美元才算免费。超出免费条件会走预充余额；余额为零时，付费请求会被拒绝。https://cloady.com/docs/ai#fr",
    "url": "https://www.nodeseek.com/post-1109911-1",
@@ -429,6 +451,17 @@
    "source": "openrouter-free",
    "score": 76,
    "published_at": "2026-12-01T14:04:25.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "还有200张2.6生图模型(day7)",
+   "summary": "url: https://api.xiaonbai.top/ api:[redacted] 1 个帖子 - 1 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3311538",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 75,
+   "published_at": "2026-12-06T08:44:17.000Z",
    "expires_at": null
   },
   {
@@ -506,6 +539,17 @@
    "source": "linuxdo-welfare",
    "score": 75,
    "published_at": "2026-12-01T01:14:18.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "福利节点第二弹，100G，48小时内有效，美日新等节点",
+   "summary": "Clash（Mihomo / FlClash） https://muse.[redacted]-ancient-firefly.yaml Surge（需要 Surge 5+ / 6 才支持 Reality） https://muse.[redacted]-ancient-firefly.conf Loon（3.x） https://muse.[redacted]-ancient-firefly.conf Quantumu…",
+   "url": "https://linux.do/t/topic/3311265",
+   "category": "cloud",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 74,
+   "published_at": "2026-12-06T07:34:45.000Z",
    "expires_at": null
   },
   {
@@ -740,6 +784,17 @@
    "expires_at": null
   },
   {
+   "title": "deepseek-v4.1-flash-1017免费无限到16点-延长到17点-继续延长时间 结束时间未定",
+   "summary": "昨天放了一波在晚上，很多人没用到，页面可能也不太熟悉，这次下午放一次 https://idc-new.ulzix.com/svcaittokens/models 使用全流程教学： 打开到我的算力点页面 下滑使用1能量能量兑换10算力点（免费模型不扣算力点，系统为安全调用必须有余额） 支付完若登录状态退出是正常的，重新登录后查看余额应已经加10算力点 创建api密钥（截图中密钥无效，请自行创建） 保存密钥到本地，云端不存密钥原文 调用会显…",
+   "url": "https://www.nodeloc.com/t/120971",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 73,
+   "published_at": "2026-12-06T06:44:03.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Manus 10w积分",
    "summary": "有效期到12/7 23:00 墨西哥IP领取 https://manus.im/zh-cn/events/mexico-app-of-the-day-202612",
    "url": "https://www.nodeloc.com/t/120830",
@@ -770,6 +825,17 @@
    "source": "linuxdo-welfare",
    "score": 73,
    "published_at": "2026-12-04T00:22:37.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "还有100张2.6生图模型(day4 已无 等明天)",
+   "summary": "url： https://api.xiaonbai.top api:[redacted](base64解码各位佬） 4 个帖子 - 2 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3293891",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2026-12-03T08:13:24.000Z",
    "expires_at": null
   },
   {
@@ -880,6 +946,17 @@
    "source": "rss-nodeloc",
    "score": 73,
    "published_at": "2026-11-19T01:44:28.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "自己写了个 B站投稿标签一键批量填写的浏览器小工具（Chrome/Edge）",
+   "summary": "好几年没发帖了，我又回来啦！！ 最近一直在传 B站视频，每次投稿填标签都挺磨人的： 标签得一个个手动敲进去，输完一个按一次回车，等它变成蓝色标签胶囊，再接着打下一个。 十几个标签就要重复十几次回车，又慢又 ...",
+   "url": "https://www.52pojie.cn/thread-2141331-1-1.html",
+   "category": "dev",
+   "obtain": "conditional",
+   "source": "rss-52pojie",
+   "score": 72,
+   "published_at": "2026-12-06T03:00:55.000Z",
    "expires_at": null
   },
   {
@@ -1488,6 +1565,17 @@
    "expires_at": null
   },
   {
+   "title": "送两个攒下来的华子哥的3个月的pro没激活的",
+   "summary": "上个月月底华子哥的激活链接，没有谷歌号了送给佬友们吧 ，一定一定要干净的谷歌号之前没有开通过任何的one订阅以及什么油管好像反正我之前开了5个谷歌只有一个号符合资格其他的都给拒了反正这个限制好像挺多咱也没摸准它的脉 什么限制我那五个都是之前没开过订阅的4个新号那1个成功的注册几个月了没开过订阅，然后链接打开然后点开始试用然后这个链接就消耗了（如果没点支付只是打开没问题只要点了支付就是已经消耗了和你这个谷歌号绑定了但是但是只有一次激活机会），换号也没用了所以拿到的佬友们一定一定准备号谷歌号和绑卡希望不要浪费 [redacted] [redacted] 8 个帖子 …",
+   "url": "https://linux.do/t/topic/3311696",
+   "category": "cloud",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 67,
+   "published_at": "2026-12-06T09:12:32.000Z",
+   "expires_at": null
+  },
+  {
    "title": "白嫖10刀多模型agent玩玩，自带个Hermes",
    "summary": "想玩的可以玩玩，谷歌登录 agentbarn.dev",
    "url": "https://www.nodeloc.com/t/120938",
@@ -1496,17 +1584,6 @@
    "source": "rss-nodeloc",
    "score": 67,
    "published_at": "2026-12-06T02:38:31.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "限时免费 DeepSeek V4.1 flash-免费到今晚22点，抓紧登了-结束了",
-   "summary": "https://idc-new.ulzix.com/svcaittokens 这里注册后生成密钥使用即可 模型/接口： deepseek-v4.1-flash https://idc-new.ulzix.com/svcaittokens/v1 若有人对deepseek其他模型有需求也可以说，可以上架，目前上架了一个模型，免费到今晚22点或用到全站10Btoken。 全站并发限制300. modeloc测试：https://modeloc…",
-   "url": "https://www.nodeloc.com/t/120892",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 67,
-   "published_at": "2026-12-05T12:52:04.000Z",
    "expires_at": null
   },
   {
@@ -1697,14 +1774,14 @@
    "expires_at": null
   },
   {
-   "title": "Minimax M4 YES！周末签到送重置卡",
-   "summary": "已经开了订阅的佬友记得去签到，我周六日签完到都获得重置卡了，又能爽蹬了。 虽然定价是贵了点，但感觉能力是真的领先国模了（虽然偶尔还是有雷霆大思考的瑕疵，但瑕不掩瑜），算上重置卡之后其实挺划算的……速度比kimi快，前端能力接近八成的opus5.5，基本跟neon能打得有来有回。 另外分享一个我自己发现的小福利吧，不清楚是不是烂大街的。如果有佬友想订阅minimax套餐的话，建议先买最低档位的，额度用完之后再升级，这时候只需要补差价就行，但购买完周限额度会完全重置，相当于白嫖了低档的套餐额度，但要注意这个尽量在一天内完成，因为它的套餐残值是按剩余天数算的（而非token用量）。 14 个帖子…",
-   "url": "https://linux.do/t/topic/3308921",
-   "category": "ai",
+   "title": "「 Augment ACE」的公益代码搜索引擎，欢迎对比挑刺找 Bug！",
+   "summary": "先晒我的实测结果和优势，欢迎大家来对比挑刺找 Bug！ 自从augment的ace 用不了后，AI 找代码全靠猜， 一顿 ls 、 grep 、连开七八个大文件硬读，又慢又费 Token godsagent-ace 。说白了就是给 AI 装个懂语义的代码搜索引擎 代替augment的ace 我觉得目前做得比较好的几个优势 中文大白话搜代码很顺手 中大型仓库省 Token、不糊涂 ** 完全免费公益开放 ** 自己测终归有盲区，跑分高不代表每个人的真实项目都好用 希望佬们 求对比、求挑刺、求报 Bug！ 直接把你的对比结论、缺点吐槽、或者报错截图贴在评论区就行 ，我每条都会看、逐个记录修复！…",
+   "url": "https://linux.do/t/topic/3311369",
+   "category": "opensource",
    "obtain": "conditional",
-   "source": "linuxdo-welfare",
+   "source": "linuxdo-develop",
    "score": 64,
-   "published_at": "2026-12-05T17:02:22.000Z",
+   "published_at": "2026-12-06T07:57:53.000Z",
    "expires_at": null
   },
   {
@@ -1862,6 +1939,17 @@
    "expires_at": null
   },
   {
+   "title": "Minimax M4 YES！周末签到送重置卡",
+   "summary": "已经开了订阅的佬友记得去签到，我周六日签完到都获得重置卡了，又能爽蹬了。 虽然定价是贵了点，但感觉能力是真的领先国模了（虽然偶尔还是有雷霆大思考的瑕疵，但瑕不掩瑜），算上重置卡之后其实挺划算的……速度比kimi快，前端能力接近八成的opus5.5，基本跟neon能打得有来有回。 另外分享一个我自己发现的小福利吧，不清楚是不是烂大街的。如果有佬友想订阅minimax套餐的话，建议先买最低档位的，额度用完之后再升级，这时候只需要补差价就行，但购买完周限额度会完全重置，相当于白嫖了低档的套餐额度，但要注意这个尽量在一天内完成，因为它的套餐残值是按剩余天数算的（而非token用量）。 17 个帖子…",
+   "url": "https://linux.do/t/topic/3308921",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 63,
+   "published_at": "2026-12-05T17:02:22.000Z",
+   "expires_at": null
+  },
+  {
    "title": "manus 免费领取10万积分",
    "summary": "https://manus.im/zh-cn/events/mexico-app-of-the-day-202612 需要老墨的IP,同时应该有时间限制 附几个墨西哥节点 这部分内容仅节点成员可见",
    "url": "https://www.nodeloc.com/t/120877",
@@ -1870,17 +1958,6 @@
    "source": "rss-nodeloc",
    "score": 63,
    "published_at": "2026-12-05T11:12:05.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【TodayAI邀请专帖】又一家免费的Personal Agent，Muse的最强国产平替，秒杀小豆！乘门槛低抓紧上车！",
-   "summary": "这是Today AI专用的邀请帖，用了邀请链接注册各得重置额度，基础套餐永久免费，也是有云端电脑送的，注册就送3个月pro和3亿偷啃，模型Deepseek4.1Flash、Qwen3.8Flash、HY4Flash都是免费用的，大家不用邀请注册也可以的，它没小豆那么恶心。 https://todayai.cn/login?utm_source=invitation&utm_id=J1eNh7C_txoj 我用Today干了两件事…",
-   "url": "https://www.nodeloc.com/t/120875",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 63,
-   "published_at": "2026-12-05T10:42:11.000Z",
    "expires_at": null
   },
   {
@@ -1980,6 +2057,17 @@
    "source": "linuxdo-welfare",
    "score": 63,
    "published_at": "2026-12-01T13:36:04.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【TodayAI邀请专帖】又一家免费的Personal Agent，Muse的最强国产平替，秒杀小豆！乘门槛低抓紧上车！",
+   "summary": "这是Today AI专用的邀请帖，用了邀请链接注册各得重置额度，基础套餐永久免费，也是有云端电脑送的，注册就送3个月pro和3亿偷啃，模型Deepseek4.1Flash、Qwen3.8Flash、HY4Flash都是免费用的，大家不用邀请注册也可以的，它没小豆那么恶心。 https://todayai.cn/login?utm_source=invitation&utm_id=J1eNh7C_txoj 我用Today干了两件事…",
+   "url": "https://www.nodeloc.com/t/120875",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 62,
+   "published_at": "2026-12-05T10:42:11.000Z",
    "expires_at": null
   },
   {
@@ -2111,94 +2199,6 @@
    "obtain": "conditional",
    "source": "github-free-for-dev",
    "score": 61,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "D1 — 5 million rows read per day, 100k rows written per day, 1 GB storage",
-   "summary": "5 million rows read per day, 100k rows written per day, 1 GB storage",
-   "url": "https://developers.cloudflare.com/d1",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 61,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cloud Functions — 2 million invocations per month (includes both background and HTTP invocations)",
-   "summary": "2 million invocations per month (includes both background and HTTP invocations)",
-   "url": "https://cloud.google.com/functions",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cloud Build — 120 build-minutes per day",
-   "summary": "120 build-minutes per day",
-   "url": "https://cloud.google.com/build",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "SNS — 1 million publishes/month",
-   "summary": "1 million publishes/month",
-   "url": "https://aws.amazon.com/sns",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "SES — 3.000 messages/month (6mo)",
-   "summary": "3.000 messages/month (6mo)",
-   "url": "https://aws.amazon.com/ses",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "SQS — 1 million messaging queue requests",
-   "summary": "1 million messaging queue requests",
-   "url": "https://aws.amazon.com/sqs",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "Azure Pipelines — 1 free job limited to 60 minutes per job, 1800 minutes per month for Linux, macO",
-   "summary": "1 free job limited to 60 minutes per job, 1800 minutes per month for Linux, macOS, and Windows",
-   "url": "https://azure.microsoft.com/services/devops/pipelines",
-   "category": "dev",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
-   "published_at": "2026-12-02T05:03:24.767Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cognitive Services — AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free ti",
-   "summary": "AI/ML APIs (Computer Vision, Translator, Face detection, Bots, etc) with free tier including limited transactions",
-   "url": "https://azure.microsoft.com/services/cognitive-services",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "github-free-for-dev",
-   "score": 59,
    "published_at": "2026-12-02T05:03:24.767Z",
    "expires_at": null
   }
