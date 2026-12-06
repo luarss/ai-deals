@@ -30,4 +30,4 @@ markers = [
 ]
 
 [tool.uv.sources]
-tollfree = { git = "https://github.com/luarss/free-llm-router", subdirectory = "python", rev = "dce283632dc91b826935754898df4afd0227043b" }
+tollfree = { git = "https://github.com/luarss/free-llm-router", subdirectory = "python", rev = "5127d88ae3957fb63c59dca5b544eac731b9182b" }

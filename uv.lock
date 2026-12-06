@@ -27,7 +27,7 @@ requires-dist = [
     { name = "lxml", specifier = ">=5.0.0" },
     { name = "pydantic", specifier = ">=2.5.0" },
     { name = "requests", specifier = ">=2.31.0" },
-    { name = "tollfree", git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=dce283632dc91b826935754898df4afd0227043b" },
+    { name = "tollfree", git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=5127d88ae3957fb63c59dca5b544eac731b9182b" },
 ]
 
 [package.metadata.requires-dev]
@@ -673,7 +673,7 @@ wheels = [
 [[package]]
 name = "tollfree"
 version = "0.2.0"
-source = { git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=dce283632dc91b826935754898df4afd0227043b#dce283632dc91b826935754898df4afd0227043b" }
+source = { git = "https://github.com/luarss/free-llm-router?subdirectory=python&rev=5127d88ae3957fb63c59dca5b544eac731b9182b#5127d88ae3957fb63c59dca5b544eac731b9182b" }
 dependencies = [
     { name = "openai" },
     { name = "python-dotenv" },
