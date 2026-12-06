@@ -168,7 +168,7 @@ MAX_TOKENS = 4000
 TEMPERATURE = 0.4
 DEEPSEEK_MAX_RETRIES = 2
 REQUEST_TIMEOUT_SECONDS = 600
-FREE_FALLBACK_PROVIDERS = ("groq", "google", "openrouter", "cerebras", "mistral")
+FREE_FALLBACK_PROVIDERS = ("groq", "google", "openrouter", "zai", "runcrate")
 SENTENCE_END = re.compile(r"[.!?][\"'\u2019\u201d)]?(?=\s)")
 THINK_BLOCK = re.compile(r"<think>.*?(?:</think>|$)", re.DOTALL)
 
