@@ -27,7 +27,7 @@ requires-dist = [
     { name = "lxml", specifier = ">=5.0.0" },
     { name = "pydantic", specifier = ">=2.5.0" },
     { name = "requests", specifier = ">=2.31.0" },
-    { name = "tollfree", specifier = "==0.2.0" },
+    { name = "tollfree", specifier = "==0.2.1" },
 ]
 
 [package.metadata.requires-dev]
@@ -672,15 +672,15 @@ wheels = [
 
 [[package]]
 name = "tollfree"
-version = "0.2.0"
+version = "0.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "openai" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2b/fb/9d5ae2e6bcb51f6aa4821b83684c617032d466897b8b8f7a9d801f1916bb/tollfree-0.2.0.tar.gz", hash = "sha256:f1c01f601ae56a8055d3c0d9d889daa9108dc37a399eafacd51948777f1af6ff", size = 8978, upload-time = "2026-12-06T05:17:47.073Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/46/42/e68ecee9e026aba94f01f3da9a85e0add97d16f2ddf4e52c3db07c93689b/tollfree-0.2.1.tar.gz", hash = "sha256:7ca2508280988b6364180f42b9260ccd59c386ca3038a591203918ff69e0c1f6", size = 9203, upload-time = "2026-12-06T06:20:01.341Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2c/d5/b5e6a3ef46ba696b8fcce089b628649d2b6ef27b55f5fa49a45161223ff0/tollfree-0.2.0-py3-none-any.whl", hash = "sha256:3ef12d0f078bce768915899aaafb35f266d4889bb81ddd0b4684fb9a5239c8d2", size = 12005, upload-time = "2026-12-06T05:17:45.917Z" },
+    { url = "https://files.pythonhosted.org/packages/07/c1/996fc2e1d8102d305776adc51b00a75d169ddc9063d768e3b8d8008b9b8d/tollfree-0.2.1-py3-none-any.whl", hash = "sha256:65e0cfe2987468a93ed96fddb0b5c5b814ea4ef8e536e091ea1871a2ee2aa089", size = 12166, upload-time = "2026-12-06T06:20:00.108Z" },
 ]
 
 [[package]]

@@ -125,7 +125,7 @@ def test_falls_back_to_free_provider_when_deepseek_fails(fake_chain):
 
 
 def test_insight_chain_puts_deepseek_first_and_skips_missing_keys(monkeypatch):
-    for name in ("GROQ_API_KEY", "GEMINI_API_KEY", "OPENROUTER_API_KEY", "CEREBRAS_API_KEY", "MISTRAL_API_KEY"):
+    for name in ("GROQ_API_KEY", "GEMINI_API_KEY", "OPENROUTER_API_KEY", "ZAI_API_KEY", "RUNCRATE_API_KEY"):
         monkeypatch.delenv(name, raising=False)
     monkeypatch.setenv("OPENROUTER_API_KEY", "o")
     chain = insights.insight_chain("d")
