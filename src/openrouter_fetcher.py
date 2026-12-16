@@ -96,29 +96,26 @@ def _derive_slug(name_or_id: str) -> str:
 # ---------------------------------------------------------------------------
 
 
+MAX_ATTEMPTS = 5
+REQUEST_TIMEOUT = (10, 20)
+
+
 def fetch_openrouter_models() -> Optional[list[dict]]:
     """Fetch model list from OpenRouter API. Returns raw data list or None on failure."""
-    for attempt in range(3):
+    for attempt in range(MAX_ATTEMPTS):
+        is_last_attempt = attempt == MAX_ATTEMPTS - 1
         try:
-            resp = requests.get(OR_API, headers=HEADERS, timeout=30)
+            resp = requests.get(OR_API, headers=HEADERS, timeout=REQUEST_TIMEOUT)
             resp.raise_for_status()
             data = resp.json()
             return data.get("data", [])
         except requests.HTTPError as exc:
-            status = exc.response.status_code if exc.response else 0
-            if status == 429:
-                wait = 2.0 * (2**attempt)
-                log.warning("OpenRouter rate-limited, retrying in %.0fs", wait)
-                time.sleep(wait)
-            else:
-                log.warning("OpenRouter HTTP %d (attempt %d/3)", status, attempt + 1)
-                if attempt == 2:
-                    return None
-        except requests.RequestException as exc:
-            log.warning("OpenRouter request error: %s (attempt %d/3)", exc, attempt + 1)
-            if attempt == 2:
-                return None
-        time.sleep(2.0)
+            status = exc.response.status_code if exc.response is not None else 0
+            log.warning("OpenRouter HTTP %d (attempt %d/%d)", status, attempt + 1, MAX_ATTEMPTS)
+        except (requests.RequestException, ValueError) as exc:
+            log.warning("OpenRouter request error: %s (attempt %d/%d)", exc, attempt + 1, MAX_ATTEMPTS)
+        if not is_last_attempt:
+            time.sleep(2.0 * (2**attempt))
     return None
 
 
