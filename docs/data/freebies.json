@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 08:45 UTC",
+ "generated_at": "2026-12-24 08:47 UTC",
  "source": "https://github.com/ZiChuanLan/freebie-radar",
  "items": [
   {
@@ -23,6 +23,17 @@
    "score": 87,
    "published_at": "2026-12-08T15:09:31.000Z",
    "expires_at": null
+  },
+  {
+   "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
+   "summary": "IT之家 12 月 24 日消息，腾讯混元今日发布新一代 flash 模型 Hy4.1 flash，Workbuddy 已首发接入， 限时免费至 2027 年 1 月 31 日 。 IT之家从腾讯 Workbuddy 公众…",
+   "url": "https://www.ithome.com/1/046/823.htm",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-ithome",
+   "score": 86,
+   "published_at": "2026-12-24T06:44:06.000Z",
+   "expires_at": "2027-12-24T23:59:59.000Z"
   },
   {
    "title": "Google Vids 限时免费生成 25 个 AI 视频",
@@ -300,6 +311,17 @@
    "expires_at": null
   },
   {
+   "title": "【情报】Grok Premium 4X 0$/14day——大家还不赶快薅羊毛，这不把额度蹬完vav",
+   "summary": "【情报】Grok Premium 4X 0$/14day——大家还不赶快薅羊毛，这不把额度蹬完vav",
+   "url": "https://t.me/s/nodeseekc/1098246",
+   "category": "ai",
+   "obtain": "free",
+   "source": "tg-cn-deals",
+   "score": 80,
+   "published_at": "2026-12-23T16:30:00.000Z",
+   "expires_at": null
+  },
+  {
    "title": "支付宝可以白嫖点国模Token",
    "summary": "支付宝可以白嫖点国模Token",
    "url": "https://t.me/s/nodeseekc/1094533",
@@ -564,6 +586,28 @@
    "expires_at": null
   },
   {
+   "title": "赠送2周grok bot",
+   "summary": "https://grok.com/refer/bot?code=WPZWWEM5VE8D 4 个帖子 - 4 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3418738",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 78,
+   "published_at": "2026-12-24T01:25:50.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "限時免費API MOSS-MOVA-1.1 Beta 视频生成模型",
+   "summary": "https://platform.moss.cn/ 模型係復旦 MOSS 嘅 MOVA，同步音畫生成，Beta，限時免費，0 點數，價錢未公布 正式 model id 要用細階：moss-mova-1.1，鎖版本就用 moss-mova-1.1-2026-12-02，你寫嘅大階版只係顯示名 係非同步任務：POST 攞 task id，再 GET 輪詢，唔係即刻回片 POST /v1/videos/",
+   "url": "https://www.nodeloc.com/t/123849",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-nodeloc",
+   "score": 78,
+   "published_at": "2026-12-23T12:37:10.000Z",
+   "expires_at": null
+  },
+  {
    "title": "muse邀请码",
    "summary": "快来看看你的个人 AI 智能体 Muse 。在加入后的 48 小时内通过“设置”兑现我的邀请码，我们就能分别获得 10 亿个 Muse 词元。 邀请码：27EFJ2 Muse Muse — Your Personal AI Agent Try Muse, your personal AI agent that gets things done. Give Muse a goal or an eve",
    "url": "https://linux.do/t/topic/3414022",
@@ -572,17 +616,6 @@
    "source": "linuxdo-welfare",
    "score": 78,
    "published_at": "2026-12-23T05:27:37.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "OpenRouter 新免费模型：Prime Intellect: INTELLECT-4 (free)",
-   "summary": "1024K 上下文 · INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recur",
-   "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
-   "category": "ai",
-   "obtain": "free",
-   "source": "openrouter-free",
-   "score": 78,
-   "published_at": "2026-12-19T02:07:52.000Z",
    "expires_at": null
   },
   {
@@ -595,17 +628,6 @@
    "score": 78,
    "published_at": "2026-12-18T03:33:38.000Z",
    "expires_at": null
-  },
-  {
-   "title": "额度变化 · 复旦 MOSS (MOSI)：新增 MOSS-MOVA-1.1 限时免费活动，并明确 MOSS-Live 1.1 的限免预计于 12 月 21 日 15:00 结束。",
-   "summary": "validity：三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；原 API 限时 6 折优惠已结束并恢复原价计费 → MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOS",
-   "url": "https://github.com/rockbenben/free-llm-intel",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-llm-intel",
-   "score": 78,
-   "published_at": "2026-12-17T00:00:00.000Z",
-   "expires_at": "2027-12-21T23:59:59.000Z"
   },
   {
    "title": "智谱七天体验卡领取",
@@ -630,15 +652,15 @@
    "expires_at": null
   },
   {
-   "title": "【调价】Grok Bot 限时将个人方案每周用量额度翻倍，持续至 2027 年 1 月 4 日",
-   "summary": "Grok Bot 官方宣布将用户每周用量额度翻倍，活动持续至 2027 年 1 月 4 日；官方配图注明该福利适用于个人订阅方案，现已生效。 SpaceXSI · 2026-12-23 · AI 辅助整理",
-   "url": "https://aimodeldb.com/zh/news/ba65d148-715c-4817-875d-b3a64f9ddd22",
+   "title": "OpenRouter 新免费模型：Prime Intellect: INTELLECT-4 (free)",
+   "summary": "1024K 上下文 · INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recur",
+   "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
    "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-ai-aimodeldb",
+   "obtain": "free",
+   "source": "openrouter-free",
    "score": 77,
-   "published_at": "2026-12-23T04:17:31.000Z",
-   "expires_at": "2027-01-04T23:59:59.000Z"
+   "published_at": "2026-12-19T02:07:52.000Z",
+   "expires_at": null
   },
   {
    "title": "ZCode Weekend Build 每次可领 1 亿 GLM-5.4 Tokens",
@@ -663,15 +685,15 @@
    "expires_at": null
   },
   {
-   "title": "额度变化 · 复旦 MOSS (MOSI)：MOSS API 限时 6 折优惠结束恢复原价，Nex-N2.6 及各音频/图像模型计费标准上调；三款模型（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0）仍保持限时免费 0 积分。",
-   "summary": "validity：三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；API 限时 6 折优惠预计于 12 月 14 日恢复原价计费 → 三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；原 API 限时 6 折优惠已",
+   "title": "额度变化 · 复旦 MOSS (MOSI)：新增 MOSS-MOVA-1.1 限时免费活动，并明确 MOSS-Live 1.1 的限免预计于 12 月 21 日 15:00 结束。",
+   "summary": "validity：三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；原 API 限时 6 折优惠已结束并恢复原价计费 → MOSS-MOVA-1.1 于 12 月 22 日 15:00 上线并限时免费；MOSS-Live 1.1 限免预计至 12 月 21 日 15:00；MOSS-VL-1.0 和 MOS",
    "url": "https://github.com/rockbenben/free-llm-intel",
    "category": "ai",
    "obtain": "free",
    "source": "rss-llm-intel",
    "score": 77,
-   "published_at": "2026-12-14T00:00:00.000Z",
-   "expires_at": "2027-12-14T23:59:59.000Z"
+   "published_at": "2026-12-17T00:00:00.000Z",
+   "expires_at": "2027-12-21T23:59:59.000Z"
   },
   {
    "title": "看到的兄弟直接去注册muse用香港节点",
@@ -751,6 +773,17 @@
    "expires_at": "2027-12-14T23:59:59.000Z"
   },
   {
+   "title": "额度变化 · 复旦 MOSS (MOSI)：MOSS API 限时 6 折优惠结束恢复原价，Nex-N2.6 及各音频/图像模型计费标准上调；三款模型（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0）仍保持限时免费 0 积分。",
+   "summary": "validity：三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；API 限时 6 折优惠预计于 12 月 14 日恢复原价计费 → 三款模型限时 0 积分（MOSS-Live-1.1、MOSS-VL-1.0、MOSS-VL-Realtime-1.0），官方未公布限免截止日；原 API 限时 6 折优惠已",
+   "url": "https://github.com/rockbenben/free-llm-intel",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-llm-intel",
+   "score": 76,
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "expires_at": "2027-12-14T23:59:59.000Z"
+  },
+  {
    "title": "豆包工作教师认证送6个月会员，有教师资格证的可以领了",
    "summary": "刚试了一下，只要有教师资格证就可以去认证，不需要填具体的学校，可以试一下，直接在豆包工作发教师认证，点链接去认证就可以 14 个帖子 - 12 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3335323",
@@ -784,14 +817,14 @@
    "expires_at": null
   },
   {
-   "title": "额度变化 · 腾讯混元 (TokenHub)：本次核查：TokenHub 官方新人体验包迁移，语言与多模态理解主账号共享 100 万 Tokens，领取活动截止 2026-12-31。",
-   "summary": "free_quota：首次开通免费赠送生文/多模态 **共 100 万 tokens**（8 款模型共享消耗）+ 文本嵌入模型 **100 万 tokens**，有效期均 **1 年**；默认资源包耗尽后不自动转入后付费 → TokenHub 新人免费体验包活动截至 2026-12-31；每个主账号一次，语言模型与多模态理解模型均列有 100 万 Tokens 免费体验额度，主账号共享。 vali",
-   "url": "https://github.com/rockbenben/free-llm-intel",
+   "title": "PixAI最高 297,500 免费积分",
+   "summary": "频道 使用 PixAI 生成二次元图片与视频，包含 247,500 基础积分 + 50,000 额外邀请奖励。 1️⃣ 注册账号 - 打开链接并注册：https://pixai.art - 使用邮箱接收 OTP 验证码完成验证 2️⃣ 兑换礼包码 进入 Redeem 页面逐个输入（兑换码随时可能失效，建议优先兑换 10 万分）： HRVSDS7H — 100,000 D9PGZV5E3RHU —",
+   "url": "https://www.nodeloc.com/t/123610",
    "category": "ai",
    "obtain": "conditional",
-   "source": "rss-llm-intel",
+   "source": "rss-nodeloc",
    "score": 75,
-   "published_at": "2026-12-23T00:00:00.000Z",
+   "published_at": "2026-12-22T07:31:38.000Z",
    "expires_at": null
   },
   {
@@ -916,6 +949,39 @@
    "expires_at": null
   },
   {
+   "title": "白嫖20刀ai额度加小机器（有门槛需要90天GitHub账号或者apple账号验证才有试用）",
+   "summary": "白嫖20刀ai额度加小机器（有门槛需要90天GitHub账号或者apple账号验证才有试用）",
+   "url": "https://t.me/s/nodeseekc/1099108",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "tg-cn-deals",
+   "score": 74,
+   "published_at": "2026-12-24T04:56:27.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Devin 领 $200 额度，可用 opus 5.6 和 6.3a",
+   "summary": "Devin最近上了FreewithChatGPT活动，免绑卡领$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛，实测可用）实测三者邮箱可以不一致。",
+   "url": "https://www.nodeseek.com/post-1151658-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2026-12-23T22:38:20.000Z",
+   "expires_at": "2027-01-22T23:22:37.929Z"
+  },
+  {
+   "title": "【调价】Grok Bot 限时将个人方案每周用量额度翻倍，持续至 2027 年 1 月 4 日",
+   "summary": "Grok Bot 官方宣布将用户每周用量额度翻倍，活动持续至 2027 年 1 月 4 日；官方配图注明该福利适用于个人订阅方案，现已生效。 SpaceXSI · 2026-12-23 · AI 辅助整理",
+   "url": "https://aimodeldb.com/zh/news/ba65d148-715c-4817-875d-b3a64f9ddd22",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-ai-aimodeldb",
+   "score": 74,
+   "published_at": "2026-12-23T04:17:31.000Z",
+   "expires_at": "2027-01-04T23:59:59.000Z"
+  },
+  {
    "title": "速蹬grokbot",
    "summary": "GrokBot：已将所有用户的每周使用限额提高一倍，有效期至1月4日。",
    "url": "https://www.nodeseek.com/post-1149282-1",
@@ -982,6 +1048,17 @@
    "expires_at": null
   },
   {
+   "title": "hubspot 2026 圣诞 AI 羊毛合集，Openai Business买一送一 留档",
+   "summary": "企业活动入口：https://offers.hubspot.com/gtm-tech-stack-2026活动截止：2026年12月31日主要面向获得风险投资支持的创业公司，部分优惠需要通过HubSpotforStartups资格审核。ChatGPTBusiness买一送一年付标准席位买一送一买1送1，买2送2，买",
+   "url": "https://www.nodeseek.com/post-1144703-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2026-12-21T04:41:29.000Z",
+   "expires_at": "2026-12-31T23:59:59.000Z"
+  },
+  {
    "title": "12月18号上的 Gemini Helium 进 AI Studio 免费档，免绑卡接替 Hydrogen...",
    "summary": "自取哈https://aistudio.google.com/",
    "url": "https://www.nodeseek.com/post-1142327-1",
@@ -1012,17 +1089,6 @@
    "source": "rss-nodeseek",
    "score": 74,
    "published_at": "2026-12-16T03:31:29.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "免费ds1214 glm5.3f",
-   "summary": "tokenrouter已上线免费版 目前速度很快 https://api.tokenrouter.com",
-   "url": "https://www.nodeloc.com/t/122487",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 74,
-   "published_at": "2026-12-16T01:34:21.000Z",
    "expires_at": null
   },
   {
@@ -1334,6 +1400,39 @@
    "expires_at": null
   },
   {
+   "title": "白嫖 30000 积分 畅跑 Seedance 2.5！",
+   "summary": "ADC AI 电影比赛 现已开放免费报名，总奖金池高达 36,000 刀 申领与使用路径：务必先提交积分申请 审核通过后约 2 到 3 个工作日 到账 随后即可在 CapCut Video Studio 内 直接选择 Seedance 2.5 生成视频 参赛完全免费，积分申请截止时间为 2027 年 2 月 20 日 建议尽早提交锁定算力额度 https://adcawards.org/ai-fi",
+   "url": "https://www.nodeloc.com/t/124015",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 73,
+   "published_at": "2026-12-24T08:32:19.000Z",
+   "expires_at": "2027-02-20T23:59:59.000Z"
+  },
+  {
+   "title": "[小渠道][netlify]白嫖几乎所有openrouter模型 6.3astra opus5.6 4neon ds1214",
+   "summary": "[别改等级] netlify 免费用户300积分,大概是1.67刀的ai余额 用法:无直接用接口,让你的agent安装登录netlify 自动部署调式ai功能部署出接口即可 后端是openrouter,参数能穿透,像是模型id+:nitro或者其他openrouter支持的参数都行,fast的basten fireworks modal随便用 只够顶级模型几次对话 但是只要你号多,flash模型像",
+   "url": "https://linux.do/t/topic/3420743",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2026-12-24T04:20:32.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "今日更新 12-24：54条羊毛情报汇总",
+   "summary": "今日汇总54条羊毛情报，包含免费VPS、免费域名、API额度、Epic免费游戏等。更多见https://nakayama.us.ci，欢迎提建议、分享羊毛。",
+   "url": "https://www.nodeseek.com/post-1152237-1",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-nodeseek",
+   "score": 73,
+   "published_at": "2026-12-24T03:42:50.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Antinuous 宣布终止与 Anthropic 的合同，联合 OpenAI 向 400 名新用户发放 Astra 额度",
    "summary": "Antinuous 宣布终止与 Anthropic 的合同，联合 OpenAI 向 400 名新用户发放 Astra 额度",
    "url": "https://t.me/s/nodeseekc/1096394",
@@ -1342,6 +1441,17 @@
    "source": "tg-cn-deals",
    "score": 73,
    "published_at": "2026-12-23T02:36:57.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "额度变化 · 腾讯混元 (TokenHub)：本次核查：TokenHub 官方新人体验包迁移，语言与多模态理解主账号共享 100 万 Tokens，领取活动截止 2026-12-31。",
+   "summary": "free_quota：首次开通免费赠送生文/多模态 **共 100 万 tokens**（8 款模型共享消耗）+ 文本嵌入模型 **100 万 tokens**，有效期均 **1 年**；默认资源包耗尽后不自动转入后付费 → TokenHub 新人免费体验包活动截至 2026-12-31；每个主账号一次，语言模型与多模态理解模型均列有 100 万 Tokens 免费体验额度，主账号共享。 vali",
+   "url": "https://github.com/rockbenben/free-llm-intel",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-llm-intel",
+   "score": 73,
+   "published_at": "2026-12-23T00:00:00.000Z",
    "expires_at": null
   },
   {
@@ -1598,6 +1708,72 @@
    "expires_at": null
   },
   {
+   "title": "dl.new 送羊毛了 每周1000万 DeepSeek token，免绑卡 GitHub 登录即可",
+   "summary": "佬友注意 ：免费档只有 DeepSeek V4.1 Flash 一个模型，1000万是按 95.5% 缓存命中折算的，缓存命中低的话实际能用的 token 会少一些。 应该是 GitHub 账号登录即可领取每周 1000 万 DeepSeek V4.1 Flash token。 链接如下 dl.new Free AI coding subscription: 10M tokens a week a",
+   "url": "https://linux.do/t/topic/3421598",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-24T07:00:23.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "grok for builders",
+   "summary": "grok.com/builders 申请后可以获得grok额度，好像还有免费的最高档订阅，需要提交自己的作品链接，各位大佬可以试试。 2 个帖子 - 2 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3419714",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-24T03:31:13.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Manus的Cue彻底开放，免邀请码免手机号了！",
+   "summary": "用美区节点进，都没让填手机号 基本就是对标 Muse，直接给 AI 发了一套“数字身份证”： • 独立手机（接电话/收发短信） • 独立邮箱（收发邮件） • 独立云电脑（24h 挂机打工） • 独立钱包（授权后直接消费） • 多 Agent 拉群协作 网页 / iOS / 安卓 / Win / Mac 全支持Google 账号或邮箱直登，有 Manus 账号的直接进 地址：cue.im",
+   "url": "https://www.nodeloc.com/t/123936",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 72,
+   "published_at": "2026-12-24T01:56:58.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Devin 送羊毛了 200🔪gpt 额度，只需要订阅 chatgpt 的账号即可",
+   "summary": "应该是有 chstgpt 订阅账号即可领取 Devin200 刀的 gpt 额度。 链接如下 app.devin.ai Devin | The AI Software Engineer Your reliable AI software engineer 直接进官网然而用 chatgpt 账号登录即可，我用 plus 账号注册和登录成功之后额度如下图 51 个帖子 - 27 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3418312",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-23T21:03:06.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【赶快来蹬】大肥鱼1214和glm5.3/超高速200t/s 额度200我起床后会关闭。",
+   "summary": "这次增加了审计功能，不允许渗透 攻击 逆向。不允许红队测试。 200并发。启用的是b300x5 和dxg spark 注意我可能起床后就关闭因为也要干活 https://api.wanai8.com/v1 Base64 编码key： [redacted]",
+   "url": "https://linux.do/t/topic/3418291",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-23T20:29:30.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用",
+   "summary": "分享个刚实测的羊毛：Keenable，AI搜索API，每月10万次免费额度（官方标价$4/千次，折合$400/月），免绑卡，Google登录建Key就能用。 给AI联网搜索+抓网页正文的，X、GitHub、B站、知乎、Reddit都能抓干净正文。支持MCP，Claude Code/Codex/Cursor都能接。 注意：隐私邮箱注册只给1000次/月，用Gmail注册才是完整10万次。超量$4/千",
+   "url": "https://linux.do/t/topic/3418257",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-23T19:17:22.000Z",
+   "expires_at": null
+  },
+  {
    "title": "OpenHands $100 免费额度",
    "summary": "价值口径：账户额度 $100（非现金），获批后用于 OpenHands AI 编程 Agent。 官方链接： Get $100 in Free OpenHands Credits | OpenHands 代价/风险：额度以参与 AI 模型训练为交换，使用中的 Agent 交互数据会共享给 micro1 用于训练。私有/工作代码不要用这个额度跑，只用公开或无敏感信息的项目。 背景：OpenHands",
    "url": "https://linux.do/t/topic/3415040",
@@ -1617,17 +1793,6 @@
    "source": "rss-nodeloc",
    "score": 72,
    "published_at": "2026-12-23T07:24:27.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
-   "summary": "从x刷到的，测了测没问题， ​1. 每月 10 万次免费，Google 登录就能领 ​2. 专供 AI 搜索和抓网页，返回干净正文 3. 实测 10 个主流站抓通 9 个（X、GitHub、YouTube、Reddit、arXiv 等），核实真假全能用 直接丢给muse调用就行，正好免得他扒资讯耗自己token keenable.ai 19 个帖子 - 17 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3413790",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 72,
-   "published_at": "2026-12-23T04:45:46.000Z",
    "expires_at": null
   },
   {
@@ -1661,6 +1826,39 @@
    "source": "rss-nodeloc",
    "score": 72,
    "published_at": "2026-12-21T11:07:46.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "白嫖1个月千问办公桌面端个人基础版会员",
+   "summary": "新用户下载使用免费领取1个月个人基础版会员，https://qwenwork.cn/download?utm_source=buming&utm_content=banner112 ，先领取然后pc端下载客户端，登陆同一个账号就可以",
+   "url": "https://www.nodeloc.com/t/123428",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 72,
+   "published_at": "2026-12-21T07:02:05.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "千问办公桌面端1个月个人基础版会员",
+   "summary": "渠道包，新用户下载使用好像可以免费领取1个月个人基础版会员 Windows 、 MAC 19 个帖子 - 9 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3399801",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 72,
+   "published_at": "2026-12-21T05:27:31.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "新注册Muse需要邀请码领1B的朋友们看过来",
+   "summary": "新注册Muse需要邀请码领1B的朋友们看过来",
+   "url": "https://t.me/s/nodeseekc/1091560",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "tg-cn-deals",
+   "score": 72,
+   "published_at": "2026-12-21T01:24:15.000Z",
    "expires_at": null
   },
   {
@@ -1716,6 +1914,17 @@
    "source": "tg-cn-deals",
    "score": 72,
    "published_at": "2026-12-17T02:02:31.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "免费ds1214 glm5.3f",
+   "summary": "tokenrouter已上线免费版 目前速度很快 https://api.tokenrouter.com",
+   "url": "https://www.nodeloc.com/t/122487",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-nodeloc",
+   "score": 72,
+   "published_at": "2026-12-16T01:34:21.000Z",
    "expires_at": null
   },
   {
@@ -1961,6 +2170,17 @@
    "expires_at": null
   },
   {
+   "title": "免費報價單、勞務報酬單產生器「台案通 QuoteTW」免註冊存 A4 PDF，內建二代健保試算與簡易合約",
+   "summary": "自由接案最花時間的往往在報價與請款前段，每次接新案子都要翻出舊的 Excel 檔改品項、算 5% 營業稅，碰到 […] 這篇文章「 免費報價單、勞務報酬單產生器「台案通 QuoteTW」免註冊存 A4 PDF，內建二代健保試算與簡易合約 」最早出現在 免費資源網 ，請追蹤 Facebook 、 X (Twitter) 、 Threads 或訂閱 RSS feed 獲取更多科技新知及免費資源相關介紹",
+   "url": "https://free.com.tw/quotetw",
+   "category": "dev",
+   "obtain": "free",
+   "source": "rss-freegroup",
+   "score": 71,
+   "published_at": "2026-12-23T09:47:58.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Kiro又送10000积分了",
    "summary": "佬们到账了吗？说一到三个工作日到账 10k credits 根据这个看新开也有 22 个帖子 - 12 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3406306",
@@ -1980,226 +2200,6 @@
    "source": "linuxdo-welfare",
    "score": 71,
    "published_at": "2026-12-22T03:18:50.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "bero今日福利 网络空间运行时间翻倍",
-   "summary": "bero今日福利 网络空间运行时间翻倍",
-   "url": "https://t.me/s/nodeseekc/1093789",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-21T23:11:45.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "组装一个铝合金小台钳，CNC铝板是嘉立创白嫖的",
-   "summary": "[k1]项目链接[/k1] 嘉立创机电工坊CNC打样：小台钳，作者：876543rT091k 视频链接 [k1]成品图[/k1] 精度不错，横竖可夹。试过加斜槽，上传之后一片要收40的超额工时费，无奈放弃 [k1]材料及工具清单[/k1] [collapse=组装过程] [k2]清点材料，确认尺寸[/k ...",
-   "url": "https://keylol.com/t1058776-1-1",
-   "category": "dev",
-   "obtain": "free",
-   "source": "rss-keylol",
-   "score": 71,
-   "published_at": "2026-12-21T15:56:26.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "七牛 云Conatus每天1亿token可以使用deepseek以及glm模型",
-   "summary": "这个活动我看1024就开始了 就是没见论坛各位佬说过 我刚试了 没问题 速度还行 直接生成api+key 都不用反代 17 个帖子 - 11 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3403105",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-21T14:20:34.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "muse免费送3b",
-   "summary": "muse免费送3b",
-   "url": "https://t.me/s/nodeseekc/1092019",
-   "category": "ai",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-21T05:27:08.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "每一代人都有自己的鸡蛋要领（AI时代的各种羊毛，持续更新，欢迎补充）",
-   "summary": "1.AWS新用户100刀试用金，做任务再领100刀，有效半年； 2.InstaBox 免费 4 核 8G虚拟机，可以用来跑测试； 3.kaggle免费领T4； 4.Northwest 免费域名（水友补充） 5.千问办公会员（水友补充） 6.ur.io免费家宽 35 个帖子 - 25 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3399176",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-21T03:30:32.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "免费的地址证明生成网站",
-   "summary": "免费的地址证明生成网站",
-   "url": "https://t.me/s/nodeseekc/1090071",
-   "category": "dev",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-20T04:48:31.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "muse放水了用临时邮箱也可以直接注册，手机端app我已经成功注册10多个了",
-   "summary": "muse放水了用临时邮箱也可以直接注册，手机端app我已经成功注册10多个了",
-   "url": "https://t.me/s/nodeseekc/1089187",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-19T13:35:02.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "支付宝这个才是大羊毛：新用户网站送1000积分，约2亿token",
-   "summary": "支付宝这个才是大羊毛：新用户网站送1000积分，约2亿token",
-   "url": "https://t.me/s/nodeseekc/1089176",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-19T13:29:33.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Gemini Pro学生订阅收到免费续期",
-   "summary": "Gemini Pro学生订阅收到免费续期",
-   "url": "https://t.me/s/nodeseekc/1089093",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-19T12:37:44.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "放个Pickle邀请码,类似muse的ai助理",
-   "summary": "https://pickle.com/i/X6L357Q2WKSN",
-   "url": "https://www.nodeseek.com/post-1141223-1",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeseek",
-   "score": 71,
-   "published_at": "2026-12-19T09:22:11.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【领鸡蛋】最近很火爆的蚂蚁的国模鸡蛋，可用ds最新模型，走邀请注册一共可以领3000积分，一天只能邀请十个人，内附ds用量统计估算",
-   "summary": "【领鸡蛋】最近很火爆的蚂蚁的国模鸡蛋，可用ds最新模型，走邀请注册一共可以领3000积分，一天只能邀请十个人，内附ds用量统计估算",
-   "url": "https://t.me/s/nodeseekc/1088395",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-19T06:28:59.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "蚂蚁数科领Token 3000积分，能调 DeepSeek-V4.1 和 Qwen4-Max",
-   "summary": "蚂蚁数科领Token 3000积分，能调 DeepSeek-V4.1 和 Qwen4-Max",
-   "url": "https://t.me/s/nodeseekc/1087252",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-18T13:28:29.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "超算MaaS特惠专场新用户¥0.1得1亿DSV4-1214 (旧活动 但是有新模型)",
-   "summary": "这是一个老活动，但是它上了DS1214 活动链接 要求：必须为新用户 测试了注册好像只能用+86手机号，购买项目必须要实名，需要用 身份证号 并 人脸验证 DS这么多羊毛，佬们估计都不缺 8 个帖子 - 7 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3381913",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-17T17:55:27.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "再送两个Muse 10亿token号",
-   "summary": "刚才送了9个大家都还挺热情的刚才又注册了两个送给大家“记得换绑邮箱哦” “ https://mail.railgun.cv:[redacted] ” “ 邮箱邮件 ” 追加一个“ 邮箱邮件 ” 16 个帖子 - 13 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3378291",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-17T06:16:00.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Google AI Pro $10 赠金API和买鸡教程",
-   "summary": "Google AI Pro $10 赠金API和买鸡教程",
-   "url": "https://t.me/s/nodeseekc/1083663",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-17T02:58:04.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【哈尔滨的鸟./】鸟人站新上大量1214，并且还搞了些别的~",
-   "summary": "不是哥们，之前我纳闷为什么没人用pure渠道，结果后面发现居然没加缓存，我就说嘛… 佬们也吱个声啊，我是真忘记了（） 另外上架了Mimo和Mistral模型，欢迎来蹬。 发点注册码，30个名额，最近就不搞活动了~ 要考试了，得复习复习 学着明日方舟的美学设计重新做了一下webUI，看起来有点太抽象了。勿喷（） 公益站链接: 社会你鸟人 注册码链接： 鸟人公益站注册码 - LD士多 有问题欢迎来反馈",
-   "url": "https://linux.do/t/topic/3372577",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-16T08:52:02.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【近期大羊毛】免费薅DS4.1F1214、STEP-5、Kimi-k3、qwen4-max 等大模型",
-   "summary": "玻尔科学空间领3万积分香鸡蛋[玫瑰] 可API调用DS4.1F1214模型 1、对话6次，最高得 10000 光子（积分） 2、送一个月会员 3、点一下【左边学术】写作得20000光子 4、邀请对话6次各得10000光子，邀请光子有效期90天 去领取： 邀请好友一起做科研 API调用领KEY页面： https://coding-plan.dp.tech 大家领完记得对话6次[跳跳]才能拿到1000",
-   "url": "https://linux.do/t/topic/3369068",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-16T01:00:14.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "免费 Gemini 20x",
-   "summary": "免费 Gemini 20x",
-   "url": "https://t.me/s/nodeseekc/1080573",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "tg-cn-deals",
-   "score": 71,
-   "published_at": "2026-12-15T14:22:34.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "君の星辰 已上线 deepseek-v4.1-flash-1214",
-   "summary": "在deepseek特惠分组，价格为官方六折，峰谷计费时间段和官方一致，满血，缓存命中百分之九十九 enjoy～ 君の星辰官网： https://ai.centos.hk 官方 QQ 群： 984087318 祝大家天天开心呀！！！ 一百个体验兑换码，领取后在登陆官网兑换即可 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 24",
-   "url": "https://linux.do/t/topic/3362167",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-14T16:21:52.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "豆包教师免费套餐可薅",
-   "summary": "豆包推出教师免费套餐（6个月） 有教师资格证照片的可直接薅（实测审核周期3-5天） 14 个帖子 - 13 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3361234",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 71,
-   "published_at": "2026-12-14T13:01:18.000Z",
    "expires_at": null
   }
  ]
