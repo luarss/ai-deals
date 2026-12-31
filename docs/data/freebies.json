@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 09:17 UTC",
+ "generated_at": "2026-12-31 09:22 UTC",
  "source": "https://github.com/ZiChuanLan/freebie-radar",
  "items": [
   {
@@ -155,6 +155,28 @@
    "score": 84,
    "published_at": "2026-12-06T15:34:45.000Z",
    "expires_at": null
+  },
+  {
+   "title": "元旦快乐，年末助力佬友们加速摸鱼送1000刀6.3-astra(第二话)",
+   "summary": "年末助力佬友们加速摸鱼送1000刀6.3-astra，约7亿token，直到用完或者号死掉，已fast加速，硬性要求： codex客户端，新会话使用 ；为提高体验质量， 只有15个会话坑位 ！！！后续额度消耗完号还没有死的话继续发！！！ baseUrl: https://luckyapi.vip ， key:[redacted]",
+   "url": "https://linux.do/t/topic/3459668",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 83,
+   "published_at": "2026-12-31T06:06:45.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash 模型限时免费随心用",
+   "summary": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash 模型限时免费随心用",
+   "url": "https://t.me/s/nodeseekc/1115364",
+   "category": "ai",
+   "obtain": "free",
+   "source": "tg-cn-deals",
+   "score": 83,
+   "published_at": "2026-12-31T02:25:48.000Z",
+   "expires_at": "2027-12-01T23:59:59.000Z"
   },
   {
    "title": "科大讯飞白送的AI临时工：每天5000积分能薅，但3个坑先看清",
@@ -330,6 +352,28 @@
    "source": "rss-smzdm",
    "score": 82,
    "published_at": "2026-12-09T00:59:38.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Codex五连重置收官，Antigravity全员回满",
+   "summary": "先说清提供方：这篇两条都是官方活动，不是第三方平台限免。一条来自OpenAI官方，Codex负责人Tibo Sottiaux在X上宣布的节日重置已经连到第五轮，五连重置收官；另一条来自Google官方，Antigravity负责人Varun Mohan宣...",
+   "url": "https://post.smzdm.com/p/a266npmn",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-smzdm",
+   "score": 81,
+   "published_at": "2026-12-31T07:57:30.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Google AI Studio: Publish more, see your data, track usage",
+   "summary": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic",
+   "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
+   "category": "ai",
+   "obtain": "free",
+   "source": "rss-google-dev-blog",
+   "score": 81,
+   "published_at": "2026-12-30T18:52:51.120Z",
    "expires_at": null
   },
   {
@@ -583,6 +627,17 @@
    "source": "github-free-for-dev",
    "score": 80,
    "published_at": "2026-12-07T11:19:15.086Z",
+   "expires_at": null
+  },
+  {
+   "title": "Adaption Labs — 现在注册送 $1250 开源模型 API 额度，无需绑卡",
+   "summary": "Adaption Labs — 现在注册送 $1250 开源模型 API 额度，无需绑卡",
+   "url": "https://t.me/s/nodeseekc/1115151",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "tg-cn-deals",
+   "score": 79,
+   "published_at": "2026-12-31T00:55:57.000Z",
    "expires_at": null
   },
   {
@@ -1290,6 +1345,28 @@
    "expires_at": null
   },
   {
+   "title": "image2.6生图1000次",
+   "summary": "api: PixelGate PixelGate · OpenAI 兼容 API 通过 PixelGate OpenAI 兼容 API 接入对话、响应与图片生成。 key: [redacted] 并发4 禁止涩涩 1 个帖子 - 1 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3459516",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 74,
+   "published_at": "2026-12-31T05:39:02.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "ChatGPT Adobe 送250 额度（价值 $10）",
+   "summary": "领取步骤：挂上美国IP，否则不会显示活动弹窗前往ChatGPT的Adobe插件页面如果页面出现活动横幅，点击Connect安装插件并登录Adobe账号（免费账号即可）这里访客也可以在对话中输入@Adobe并选中插件，随便发一张图片，然后发送指令：[redacted]前往Setting",
+   "url": "https://www.nodeseek.com/post-1169008-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2026-12-30T12:42:48.000Z",
+   "expires_at": null
+  },
+  {
    "title": "还有100张2.6生图模型(day12 中间断了忙着找工作，呜呜呜)",
    "summary": "url: https://api.xiaonbai.top/ api:[redacted]（base64解码） 2 个帖子 - 2 位参与者 阅读完整话题",
    "url": "https://linux.do/t/topic/3454818",
@@ -1298,17 +1375,6 @@
    "source": "linuxdo-welfare",
    "score": 74,
    "published_at": "2026-12-30T06:50:31.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【开发者自荐】ReaderMarkdown：在 Chrome 中阅读、编辑并离线分享 Markdown",
-   "summary": "软件名称 ReaderMarkdown 一句简介 在 Chrome 中直接阅读、编辑 Markdown，并把报告导出成一个可离线打开的 HTML 文件。 应用平台 Chrome 桌面浏览器（支持中文界面） 推荐类型 【开发者自荐】 是否收费 免费使用 Chrome 扩展。 应用简介 Markdown 写文档很顺手，但把包含图片、流程图和公式的报告发给同事时，对方不一定装了 Markdown 阅读器",
-   "url": "https://meta.appinn.net/t/topic/100599",
-   "category": "dev",
-   "obtain": "free",
-   "source": "rss-meta-appinn",
-   "score": 74,
-   "published_at": "2026-12-30T06:40:56.000Z",
    "expires_at": null
   },
   {
@@ -1829,15 +1895,48 @@
    "expires_at": null
   },
   {
-   "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
-   "summary": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
-   "url": "https://t.me/s/nodeseekc/1113925",
+   "title": "新平台Adaption 薅 $1000 额度，可用GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B",
+   "summary": "今天试了这个Adaption 平台，注册完到账 了$1000 额度，可以直接把这条帖子扔给 muse 帮你弄，不绑卡 模型有 GLM-5.2、DeepSeek V4.1 Flash、Qwen 397B，我实测了能通的，$1000 可以用很久了，上面没有说额度使用期限，应该是永久的 5 个帖子 - 4 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3460199",
    "category": "ai",
    "obtain": "conditional",
-   "source": "tg-cn-deals",
+   "source": "linuxdo-welfare",
    "score": 73,
-   "published_at": "2026-12-30T08:32:25.000Z",
+   "published_at": "2026-12-31T07:25:40.000Z",
    "expires_at": null
+  },
+  {
+   "title": "豆包免费领鸡腿或者豆包额度",
+   "summary": "1.登豆包电脑版 2.工作模式搜索 豆包工作年度回顾 4 个帖子 - 4 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3459700",
+   "category": "ai",
+   "obtain": "free",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2026-12-31T06:11:01.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "🤯 10 亿 token 免费领！免绑卡。",
+   "summary": "🤯 10 亿 token 免费领！免绑卡。 Articul8 是英特尔拆出来的 AI 公司，专门做判断、打分、分类的决策模型，文字图片视频音频都能看。 🔥 10 亿 token，90 天有效 🔥 免绑卡，0 元结账 🔥 多模态，PDF 图片视频直接喂 复制这段给 Muse： 帮我注册 Articul8，注册免费套餐，不绑卡，确认 10 亿 token 到账，把截图发我。 90 天到期，用得上的抓紧",
+   "url": "https://www.nodeloc.com/t/125173",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeloc",
+   "score": 73,
+   "published_at": "2026-12-31T05:12:40.000Z",
+   "expires_at": "2027-03-31T08:14:41.713Z"
+  },
+  {
+   "title": "额度变化 · 七牛云 Conatus：Conatus 活动续期至 2027 年 1 月 31 日 23:59 北京时间，原免费档及充值条件不变。",
+   "summary": "free_quota：Conatus 活动截至 2026-12-31：已实名认证用户每日 1 亿 Token，任意一笔大于 100 元且已到账的充值（多笔不累计）后每日 10 亿 Token，每日 00:00 重置，当日未用不结转，按输入+输出 Token 计量（缓存命中输入也计入），不扣减账户余额/资源包/订阅额度/积分。 独立 Nemotron 免费版本未公布固定截止日或额度数字；不能套用 C",
+   "url": "https://github.com/rockbenben/free-llm-intel",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-llm-intel",
+   "score": 73,
+   "published_at": "2026-12-30T16:00:00.000Z",
+   "expires_at": "2027-01-31T23:59:59.000Z"
   },
   {
    "title": "新注册了一个MUSE，感觉超好用。正文附有邀请码，新人用我的可以互加10亿Token",
@@ -1849,17 +1948,6 @@
    "score": 73,
    "published_at": "2026-12-29T08:51:59.000Z",
    "expires_at": null
-  },
-  {
-   "title": "免费领取 2 个月 Perplexity Pro + 3,000 Computer 积分",
-   "summary": "频道 💎 活动权益 • 2 个月 Perplexity Pro 会员 — • 3,000 点一次性 Perplexity Computer 积分（未使用将在 30 天后过期） • 无需绑定信用卡，到期不会自动续费 ⚠️ 参与条件 这部分内容仅节点成员可见",
-   "url": "https://www.nodeloc.com/t/124844",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 73,
-   "published_at": "2026-12-29T08:23:08.000Z",
-   "expires_at": "2027-01-28T20:03:21.185Z"
   },
   {
    "title": "【iOS 限免】原价118港币的本地AI终身会员免费领，港区实测，断网也能用",
@@ -2113,94 +2201,6 @@
    "score": 73,
    "published_at": "2026-12-08T22:56:39.000Z",
    "expires_at": null
-  },
-  {
-   "title": "35个100M，可用glm5.3f,deepseekv4f0731,minimax2.7",
-   "summary": "Downloads.zip (13.6 KB) 8 个帖子 - 6 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3324721",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-12-08T12:54:20.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Manus免费1万分 领取教学",
-   "summary": "Manus免费1万分 领取教学",
-   "url": "https://t.me/s/nodeseekc/1064292",
-   "category": "ai",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 73,
-   "published_at": "2026-12-08T05:52:52.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "亚马逊卖家免费领一年 AWS Quick Plus",
-   "summary": "Amazon Web Services – 19 Nov 26 Run your whole selling business in AWS Quick | Amazon Web Services Most sellers do not need another AI product to learn. They need the tools and information they alread",
-   "url": "https://linux.do/t/topic/3319423",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-12-07T15:45:21.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "还有100张2.6生图模型(day8)",
-   "summary": "url: https://api.xiaonbai.top/ api:[redacted]（base64解码） 1 个帖子 - 1 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3317382",
-   "category": "ai",
-   "obtain": "free",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-12-07T09:03:21.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "CODEWEB 在线编程平台限量免费使用",
-   "summary": "CODEWEB 在线编程平台限量免费使用 目前支持网页版，电脑客户端 https://www.2o.ink/",
-   "url": "https://www.nodeloc.com/t/121125",
-   "category": "dev",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 73,
-   "published_at": "2026-12-07T05:14:48.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "分享一个生图网站，无需登录",
-   "summary": "https://raphael.app/zh 不单单是搞点基础生图，像 Seedream、GPT Image 还有 Nano Banana 这种级别的模型，全都由着你随便使唤。 顺带还白送图片编辑、一键抠图去背景、智能扩图，外加超清放大这些神仙功能。 号称免费，发挥你的想象",
-   "url": "https://www.nodeloc.com/t/120140",
-   "category": "ai",
-   "obtain": "free",
-   "source": "rss-nodeloc",
-   "score": 73,
-   "published_at": "2026-11-30T17:14:50.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "【无门槛】adaptionlabs 注册送$1000，可用glm-5.3-flash、deepseek-v4.1-flash-1017等等模型",
-   "summary": "1、注册地址： http://adaptionlabs.ai 邮箱注册即可 2、Free 限制： 25 RPM / 250,000 TPM ，超限 429 3、模型列表 4、 Responses 接口 叠个甲，线报x看到的，不是我的站，别炼化我了 12 个帖子 - 12 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3455186",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 72,
-   "published_at": "2026-12-30T07:46:12.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "StepFun Step Code 邀请：新人领 5000 万 Credits，邀请人 3 亿",
-   "summary": "StepFun 阶跃星辰 Step Code 桌面端邀请活动，12 月 31 日截止。 新人通过邀请链接注册，填邀请码并完成首次对话，手动领取 50M（5000万）Credits 新人礼。邀请人每邀请一位到账 300M（3亿）Credits，最多 5 份。 模型有 step-5、step-3.7-flash、deepseek-v4.1-flash 等，全模型通用。 新人 50M 有效期到 12 月",
-   "url": "https://www.nodeloc.com/t/124998",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 72,
-   "published_at": "2026-12-30T06:43:28.000Z",
-   "expires_at": "2026-12-31T23:59:59.000Z"
   }
  ]
 }
