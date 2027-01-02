@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 09:43 UTC",
+ "generated_at": "2027-01-02 09:05 UTC",
  "source": "https://github.com/ZiChuanLan/freebie-radar",
  "items": [
   {
@@ -34,17 +34,6 @@
    "score": 87,
    "published_at": "2026-12-25T16:11:31.000Z",
    "expires_at": null
-  },
-  {
-   "title": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
-   "summary": "# Sybil 全部模型免费至 2027 年 1 月 1 日",
-   "url": "https://t.me/s/nodeseekc/1103395",
-   "category": "ai",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 87,
-   "published_at": "2026-12-25T15:15:36.000Z",
-   "expires_at": "2027-01-01T23:59:59.000Z"
   },
   {
    "title": "分享10个muse10亿成品号",
@@ -366,6 +355,17 @@
    "expires_at": null
   },
   {
+   "title": "免费送大家Sub2API体验 astra6.3，还有1000美金周限额，每天300美金到1.5日为止。",
+   "summary": "免费送大家Sub2API体验 astra6.3，还有1000美金周限额，每天300美金到1.5日为止。",
+   "url": "https://t.me/s/nodeseekc/1119642",
+   "category": "ai",
+   "obtain": "free",
+   "source": "tg-cn-deals",
+   "score": 81,
+   "published_at": "2027-01-02T01:27:41.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Codex五连重置收官，Antigravity全员回满",
    "summary": "先说清提供方：这篇两条都是官方活动，不是第三方平台限免。一条来自OpenAI官方，Codex负责人Tibo Sottiaux在X上宣布的节日重置已经连到第五轮，五连重置收官；另一条来自Google官方，Antigravity负责人Varun Mohan宣...",
    "url": "https://post.smzdm.com/p/a266npmn",
@@ -473,6 +473,17 @@
    "source": "linuxdo-welfare",
    "score": 81,
    "published_at": "2026-12-09T06:35:46.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Cloudflare Tunnel — You can expose locally running HTTP port over a tunnel to a random subdomain on",
+   "summary": "You can expose locally running HTTP port over a tunnel to a random subdomain on trycloudflare.com use Quick Tunnels, No account required. More features (TCP tunnel, Load balancing, VPN) in Zero Trust",
+   "url": "https://www.cloudflare.com/products/tunnel",
+   "category": "dev",
+   "obtain": "free",
+   "source": "github-free-for-dev",
+   "score": 81,
+   "published_at": "2026-12-07T11:19:15.086Z",
    "expires_at": null
   },
   {
@@ -638,17 +649,6 @@
    "source": "tg-cn-deals",
    "score": 80,
    "published_at": "2026-12-10T00:26:51.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "Cloudflare Tunnel — You can expose locally running HTTP port over a tunnel to a random subdomain on",
-   "summary": "You can expose locally running HTTP port over a tunnel to a random subdomain on trycloudflare.com use Quick Tunnels, No account required. More features (TCP tunnel, Load balancing, VPN) in Zero Trust",
-   "url": "https://www.cloudflare.com/products/tunnel",
-   "category": "dev",
-   "obtain": "free",
-   "source": "github-free-for-dev",
-   "score": 80,
-   "published_at": "2026-12-07T11:19:15.086Z",
    "expires_at": null
   },
   {
@@ -916,6 +916,17 @@
    "expires_at": null
   },
   {
+   "title": "Adaption Labs 注册送 1000 刀 Credit，可白嫖 Gemma 4 / Qwen 4 / DeepSeek API",
+   "summary": "偶然发现一个海外AI推理平台AdaptionLabs，目前新用户注册直接送1000刀额度（Credits），实测无需绑卡，注册就能在后台生成APIKey调用。•可用模型：支持gemma-4-26b-a4b-it、gemma-4-31b-it、qwen4-35b-a3b（1M上下文）、deepseek-v4.1-fl",
+   "url": "https://www.nodeseek.com/post-1175060-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 77,
+   "published_at": "2027-01-02T06:03:45.000Z",
+   "expires_at": null
+  },
+  {
    "title": "额度变化 · Jina AI：官方明确 embeddings-v4 因研究许可证免费提供 API，仅限研究及非商用，吞吐受限，不适合生产。",
    "summary": "free_models：**Reader API**（r.jina.ai 网页转 Markdown）—— 免 key **20 RPM**、免费 key **500 RPM**、`jina-embeddings-v5`、`jina-reranker-v3.5` —— 共享新用户 Key 的一次性 **10M tokens** 免费额度，限非商用 → **Reader API**（r.jina.ai",
    "url": "https://github.com/rockbenben/free-llm-intel",
@@ -1002,17 +1013,6 @@
    "score": 77,
    "published_at": "2026-12-06T08:50:59.000Z",
    "expires_at": null
-  },
-  {
-   "title": "【调价】Perplexity 推出 GitHub 验证限时福利：Pro 与 Max 用户可领 50 美元 Perplexity Computer credits，免费账户 25 美元",
-   "summary": "Perplexity 宣布，用户验证 GitHub 账户即可领取 Perplexity Computer credits，截至 1 月 31 日：Pro 与 Max 订阅用户 50 美元，免费账户 25 美元且仅限 Light 模式。 Perplexity · 2027-01-01 · AI 辅助整理",
-   "url": "https://aimodeldb.com/zh/news/2027-01-perplexity-github-computer-credits",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-ai-aimodeldb",
-   "score": 76,
-   "published_at": "2026-12-31T22:15:37.000Z",
-   "expires_at": "2027-01-31T23:59:59.000Z"
   },
   {
    "title": "腾讯云国际站 TokenHub 每个语言模型送 100 万 tokens，月底截止",
@@ -1213,6 +1213,17 @@
    "expires_at": null
   },
   {
+   "title": "Vaaya 免费 LLM API：免绑卡、GitHub 老账号领每天自动领 20 万 Token，无需额外操作，4 个开源模型+语音转录",
+   "summary": "注意第一行：条款明示免费模型中国大陆不可用，要海外节点；额度IST午夜重置不结转。免绑卡，不需订阅GitHub老账号：连接≥90天的GitHub账号，一号一份额度免费模型：文本DeepSeekV4.1Flash：主力，1M上下文，编码/长文档都行GPT-OSS120B/20B：OpenAI开源的推理模型，120B强",
+   "url": "https://www.nodeseek.com/post-1160178-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 75,
+   "published_at": "2026-12-27T02:50:51.000Z",
+   "expires_at": null
+  },
+  {
    "title": "Google 免费提供 6 个月 Antigravity Ultra 科研渠道 留档",
    "summary": "申请方式打开申请页面：https://antigravity.google/use-cases/science填写机构邮箱和实验室主页。提供ORCID或GoogleScholar个人主页。用3～4句话介绍自己的研究。福利内容Antigravity最高使用额度。Gemini4Argon使用权限。SciencePlug",
    "url": "https://www.nodeseek.com/post-1158389-1",
@@ -1364,6 +1375,28 @@
    "source": "linuxdo-welfare",
    "score": 75,
    "published_at": "2026-12-07T09:21:40.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "Munito 免费档 验个手机号就能用，每个模型单独算额度",
+   "summary": "法国的推理平台，deepseekv4.1flash每天100万token，其他聊天模型每天400万，早上8点重置跑的是闲置算力高峰会503，单次上下文最多256khttps://docs.munito.ai/rate-limits",
+   "url": "https://www.nodeseek.com/post-1174199-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2027-01-01T15:15:42.000Z",
+   "expires_at": null
+  },
+  {
+   "title": "🎁 Perplexity Computer：通过 GitHub 验证领取 $25 免费额度",
+   "summary": "免费版Perplexity账户完成GitHub验证后，可获得2,500Computer积分，可在Light（轻量）模式下使用。PerplexityComputer是Perplexity的云端AI智能体（Agent），可处理编程和多步骤任务。🚩领取条件注册满90天的活跃GitHub账号Perplexity账户（免费",
+   "url": "https://www.nodeseek.com/post-1173148-1",
+   "category": "ai",
+   "obtain": "conditional",
+   "source": "rss-nodeseek",
+   "score": 74,
+   "published_at": "2027-01-01T06:14:28.000Z",
    "expires_at": null
   },
   {
@@ -1928,14 +1961,14 @@
    "expires_at": null
   },
   {
-   "title": "OpenRouter 新免费模型：Recursive: Flint Latest (free)",
-   "summary": "256K 上下文 · This model always redirects to the latest model in the Flint family.",
-   "url": "https://openrouter.ai/~recursive/flint-latest:free",
+   "title": "river ai没薅的可以去薅一下，只需要注册账户，能用opus5.6和6.3astra",
+   "summary": "好像需要干净的Ip,不然注册账户直接直接拒绝，我用搬瓦工vps通不过，换成住宅ip就过了。 38 个帖子 - 28 位参与者 阅读完整话题",
+   "url": "https://linux.do/t/topic/3467576",
    "category": "ai",
-   "obtain": "free",
-   "source": "openrouter-free",
-   "score": 74,
-   "published_at": "2026-12-02T23:07:27.000Z",
+   "obtain": "conditional",
+   "source": "linuxdo-welfare",
+   "score": 73,
+   "published_at": "2027-01-02T03:45:47.000Z",
    "expires_at": null
   },
   {
@@ -2167,39 +2200,6 @@
    "source": "rss-nodeseek",
    "score": 73,
    "published_at": "2026-12-17T06:04:12.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程",
-   "summary": "白嫖 5GB 磁盘 + 自定义域名！极简探针免费部署，Cloady 与 Railway 小白级教程",
-   "url": "https://t.me/s/nodeseekc/1082481",
-   "category": "dev",
-   "obtain": "free",
-   "source": "tg-cn-deals",
-   "score": 73,
-   "published_at": "2026-12-16T10:50:25.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "阿里云ECS免费试用个人300元可用3个月",
-   "summary": "阿里云轻量应用服务器个人可以免费试用1个月。这个不冲突用完还可以领ECS个人试用300额度，费用可以用最低档0.123元/小时，能用3个月。这个能选香港服务器，费用高点。 6 个帖子 - 5 位参与者 阅读完整话题",
-   "url": "https://linux.do/t/topic/3359137",
-   "category": "cloud",
-   "obtain": "conditional",
-   "source": "linuxdo-welfare",
-   "score": 73,
-   "published_at": "2026-12-14T07:36:08.000Z",
-   "expires_at": null
-  },
-  {
-   "title": "deepseek-v4.1-flash-1017羊毛",
-   "summary": "https://runcomputer.id/#harga，发现这个网站的deepseek-v4.1-flash-1017模型，可以免费使用，只要邮箱注册，大家可以去撸羊毛",
-   "url": "https://www.nodeloc.com/t/121869",
-   "category": "ai",
-   "obtain": "conditional",
-   "source": "rss-nodeloc",
-   "score": 73,
-   "published_at": "2026-12-12T06:37:10.000Z",
    "expires_at": null
   }
  ]
